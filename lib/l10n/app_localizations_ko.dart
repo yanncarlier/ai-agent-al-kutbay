@@ -63,12 +63,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get backBtn => '후면';
 
   @override
-  String get voiceLogs => '음성 로그';
-
-  @override
-  String get voiceLogsTooltip => '음성 로그';
-
-  @override
   String get settings => '설정';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get couldNotDeleteVoiceLog => '음성 로그를 삭제할 수 없습니다';
 
   @override
-  String get noVoiceLogsYet => '아직 음성 로그가 없습니다';
-
-  @override
-  String get couldNotLoadVoiceLogs => '음성 로그를 불러올 수 없습니다.';
-
-  @override
   String get userVoice => '사용자 음성';
 
   @override
@@ -129,7 +117,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get saveApiKey => 'API 키 저장';
 
   @override
-  String get apiKeySaved => 'API 키가 저장되었습니다.';
+  String get apiKeySaved => 'API 키가 성공적으로 저장되었습니다';
 
   @override
   String get apiEndpoint => 'API 엔드포인트';
@@ -192,11 +180,52 @@ class AppLocalizationsKo extends AppLocalizations {
   String get termsOfService => '서비스 이용약관';
 
   @override
-  String get language => 'Language';
+  String get language => '언어';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => '언어 선택';
 
   @override
   String get view => '보기';
+
+  @override
+  String get close => '닫기';
+
+  @override
+  String get streamingMetrics => '스트리밍 지표';
+
+  @override
+  String get languageAndSupport => '언어 및 지원';
+
+  @override
+  String get saveAllSettings => '모든 설정 저장';
+
+  @override
+  String get allSettingsSaved => '모든 연결 설정이 저장되었습니다!';
+
+  @override
+  String get micChunkAccumulation => '마이크 청크 누적';
+
+  @override
+  String get immediateLowestLatency => '즉시 (최저 지연 시간)';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× 배치';
+  }
+
+  @override
+  String get hintInstantSend => '1 = 즉시 전송';
+
+  @override
+  String get hintMaxBatch => '8 = 최대 배치';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected => '소리가 감지될 때만 오디오 전송';
+
+  @override
+  String get savesBandwidth => '대역폭을 절약합니다.';
+
+  @override
+  String get soundDetection => '소리 감지';
 }

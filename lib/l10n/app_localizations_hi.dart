@@ -63,12 +63,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get backBtn => 'पीछे';
 
   @override
-  String get voiceLogs => 'वॉइस लॉग';
-
-  @override
-  String get voiceLogsTooltip => 'वॉइस लॉग';
-
-  @override
   String get settings => 'सेटिंग्स';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get couldNotDeleteVoiceLog => 'वॉइस लॉग हटाया नहीं जा सका';
 
   @override
-  String get noVoiceLogsYet => 'अभी तक कोई वॉइस लॉग नहीं';
-
-  @override
-  String get couldNotLoadVoiceLogs => 'वॉइस लॉग लोड नहीं हो सके।';
-
-  @override
   String get userVoice => 'उपयोगकर्ता की आवाज़';
 
   @override
@@ -129,7 +117,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get saveApiKey => 'API कुंजी सहेजें';
 
   @override
-  String get apiKeySaved => 'API कुंजी सहेजी गई।';
+  String get apiKeySaved => 'API कुंजी सफलतापूर्वक सहेजी गई';
 
   @override
   String get apiEndpoint => 'API एंडपॉइंट';
@@ -193,11 +181,53 @@ class AppLocalizationsHi extends AppLocalizations {
   String get termsOfService => 'सेवा की शर्तें';
 
   @override
-  String get language => 'Language';
+  String get language => 'भाषा';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => 'भाषा चुनें';
 
   @override
   String get view => 'देखें';
+
+  @override
+  String get close => 'बंद करें';
+
+  @override
+  String get streamingMetrics => 'स्ट्रीमिंग मेट्रिक्स';
+
+  @override
+  String get languageAndSupport => 'भाषा और सहायता';
+
+  @override
+  String get saveAllSettings => 'सभी सेटिंग्स सहेजें';
+
+  @override
+  String get allSettingsSaved => 'सभी कनेक्शन सेटिंग्स सहेजी गईं!';
+
+  @override
+  String get micChunkAccumulation => 'माइक चंक संचय';
+
+  @override
+  String get immediateLowestLatency => 'तुरंत (न्यूनतम लेटेंसी)';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× बैच';
+  }
+
+  @override
+  String get hintInstantSend => '1 = तुरंत भेजें';
+
+  @override
+  String get hintMaxBatch => '8 = अधिकतम बैच';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'केवल ध्वनि पहचाने जाने पर ऑडियो भेजें';
+
+  @override
+  String get savesBandwidth => 'बैंडविड्थ बचाता है।';
+
+  @override
+  String get soundDetection => 'ध्वनि पहचान';
 }

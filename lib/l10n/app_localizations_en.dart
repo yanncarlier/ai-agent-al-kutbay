@@ -63,12 +63,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backBtn => 'BACK';
 
   @override
-  String get voiceLogs => 'Voice Logs';
-
-  @override
-  String get voiceLogsTooltip => 'Voice logs';
-
-  @override
   String get settings => 'Settings';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get couldNotDeleteVoiceLog => 'Could not delete voice log';
 
   @override
-  String get noVoiceLogsYet => 'No voice logs yet';
-
-  @override
-  String get couldNotLoadVoiceLogs => 'Could not load voice logs.';
-
-  @override
   String get userVoice => 'User voice';
 
   @override
@@ -126,10 +114,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get apiKey => 'API Key';
 
   @override
-  String get saveApiKey => 'Save API key';
+  String get saveApiKey => 'Save API Key';
 
   @override
-  String get apiKeySaved => 'API key saved.';
+  String get apiKeySaved => 'API Key saved successfully';
 
   @override
   String get apiEndpoint => 'API Endpoint';
@@ -200,4 +188,46 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get view => 'View';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get streamingMetrics => 'Streaming Metrics';
+
+  @override
+  String get languageAndSupport => 'Language & Support';
+
+  @override
+  String get saveAllSettings => 'Save All Settings';
+
+  @override
+  String get allSettingsSaved => 'All connection settings saved!';
+
+  @override
+  String get micChunkAccumulation => 'Mic Chunk Accumulation';
+
+  @override
+  String get immediateLowestLatency => 'Immediate (lowest latency)';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× batch';
+  }
+
+  @override
+  String get hintInstantSend => '1 = instant send';
+
+  @override
+  String get hintMaxBatch => '8 = max batch';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'Send audio only when sound detected';
+
+  @override
+  String get savesBandwidth => 'Saves bandwidth.';
+
+  @override
+  String get soundDetection => 'Sound Detection';
 }

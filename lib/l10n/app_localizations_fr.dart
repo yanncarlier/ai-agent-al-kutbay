@@ -64,12 +64,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get backBtn => 'ARRIÈRE';
 
   @override
-  String get voiceLogs => 'Journaux Vocaux';
-
-  @override
-  String get voiceLogsTooltip => 'Journaux vocaux';
-
-  @override
   String get settings => 'Paramètres';
 
   @override
@@ -104,13 +98,6 @@ class AppLocalizationsFr extends AppLocalizations {
       'Impossible de supprimer le journal vocal';
 
   @override
-  String get noVoiceLogsYet => 'Aucun journal vocal pour le moment';
-
-  @override
-  String get couldNotLoadVoiceLogs =>
-      'Impossible de charger les journaux vocaux.';
-
-  @override
   String get userVoice => 'Voix de l\'utilisateur';
 
   @override
@@ -132,7 +119,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get saveApiKey => 'Enregistrer la clé API';
 
   @override
-  String get apiKeySaved => 'Clé API enregistrée.';
+  String get apiKeySaved => 'Clé API enregistrée avec succès';
 
   @override
   String get apiEndpoint => 'Point d\'accès API';
@@ -196,11 +183,53 @@ class AppLocalizationsFr extends AppLocalizations {
   String get termsOfService => 'Conditions d\'utilisation';
 
   @override
-  String get language => 'Language';
+  String get language => 'Langue';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => 'Sélectionner la langue';
 
   @override
   String get view => 'Afficher';
+
+  @override
+  String get close => 'Fermer';
+
+  @override
+  String get streamingMetrics => 'Métriques de streaming';
+
+  @override
+  String get languageAndSupport => 'Langue et assistance';
+
+  @override
+  String get saveAllSettings => 'Enregistrer tous les paramètres';
+
+  @override
+  String get allSettingsSaved => 'Paramètres de connexion enregistrés !';
+
+  @override
+  String get micChunkAccumulation => 'Accumulation de segments de micro';
+
+  @override
+  String get immediateLowestLatency => 'Immédiat (latence minimale)';
+
+  @override
+  String nxBatch(int n) {
+    return 'Lot de $n×';
+  }
+
+  @override
+  String get hintInstantSend => '1 = envoi instantané';
+
+  @override
+  String get hintMaxBatch => '8 = lot maximum';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'N\'envoyer l\'audio que lorsqu\'un son est détecté';
+
+  @override
+  String get savesBandwidth => 'Économise la bande passante.';
+
+  @override
+  String get soundDetection => 'Détection du son';
 }

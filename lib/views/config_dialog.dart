@@ -71,7 +71,7 @@ class _ConfigDialogState extends State<ConfigDialog> {
               // ── STREAMING ──────────────────────────────────────────────
               _settingsActionTile(
                 icon: Icons.speed_outlined,
-                title: 'Streaming Metrics',
+                title: _l10n.streamingMetrics,
                 onTap: () {
                   Navigator.push(
                     context,
@@ -87,7 +87,7 @@ class _ConfigDialogState extends State<ConfigDialog> {
               // ── PREFERENCES LINK ─────────────────────────────────────────
               _settingsActionTile(
                 icon: Icons.tune_outlined,
-                title: 'Language & Support',
+                title: _l10n.languageAndSupport,
                 onTap: () {
                   Navigator.push(
                     context,
@@ -113,8 +113,8 @@ class _ConfigDialogState extends State<ConfigDialog> {
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context),
-          child: const Text('Close',
-              style: TextStyle(color: Colors.grey)),
+          child: Text(_l10n.close,
+              style: const TextStyle(color: Colors.grey)),
         ),
       ],
     );

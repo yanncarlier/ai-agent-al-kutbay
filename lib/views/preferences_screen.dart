@@ -45,9 +45,9 @@ class PreferencesScreen extends StatelessWidget {
           icon: const Icon(Icons.arrow_back_ios_new, color: Colors.white70),
           onPressed: () => Navigator.pop(context),
         ),
-        title: const Text(
-          'Language & Support',
-          style: TextStyle(
+        title: Text(
+          l10n.languageAndSupport,
+          style: const TextStyle(
             color: Colors.white,
             fontSize: 17,
             fontWeight: FontWeight.w600,
@@ -214,11 +214,12 @@ class PreferencesScreen extends StatelessWidget {
       );
 
   Future<void> _openUrl(BuildContext context, String href) async {
+    final l10n = AppLocalizations.of(context)!;
     final uri = Uri.parse(href);
     if (!await launchUrl(uri, mode: LaunchMode.externalApplication)) {
       if (!context.mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open browser.')),
+        SnackBar(content: Text(l10n.unableToOpenBrowser)),
       );
     }
   }

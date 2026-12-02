@@ -63,12 +63,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get backBtn => '后置';
 
   @override
-  String get voiceLogs => '语音记录';
-
-  @override
-  String get voiceLogsTooltip => '语音日志';
-
-  @override
   String get settings => '设置';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get couldNotDeleteVoiceLog => '无法删除语音记录';
 
   @override
-  String get noVoiceLogsYet => '暂无语音记录';
-
-  @override
-  String get couldNotLoadVoiceLogs => '无法加载语音记录。';
-
-  @override
   String get userVoice => '用户语音';
 
   @override
@@ -129,7 +117,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get saveApiKey => '保存 API 密钥';
 
   @override
-  String get apiKeySaved => 'API 密钥已保存。';
+  String get apiKeySaved => 'API 密钥保存成功';
 
   @override
   String get apiEndpoint => 'API 端点';
@@ -199,6 +187,47 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get view => '查看';
+
+  @override
+  String get close => '关闭';
+
+  @override
+  String get streamingMetrics => '流式传输指标';
+
+  @override
+  String get languageAndSupport => '语言与支持';
+
+  @override
+  String get saveAllSettings => '保存所有设置';
+
+  @override
+  String get allSettingsSaved => '所有连接设置已保存！';
+
+  @override
+  String get micChunkAccumulation => '麦克风数据块累积';
+
+  @override
+  String get immediateLowestLatency => '立即发送（最低延迟）';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× 批量';
+  }
+
+  @override
+  String get hintInstantSend => '1 = 立即发送';
+
+  @override
+  String get hintMaxBatch => '8 = 最大批量';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected => '仅在检测到声音时发送音频';
+
+  @override
+  String get savesBandwidth => '节省带宽。';
+
+  @override
+  String get soundDetection => '声音检测';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -260,12 +289,6 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get backBtn => '后置';
 
   @override
-  String get voiceLogs => '语音记录';
-
-  @override
-  String get voiceLogsTooltip => '语音日志';
-
-  @override
   String get settings => '设置';
 
   @override
@@ -299,12 +322,6 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get couldNotDeleteVoiceLog => '无法删除语音记录';
 
   @override
-  String get noVoiceLogsYet => '暂无语音记录';
-
-  @override
-  String get couldNotLoadVoiceLogs => '无法加载语音记录。';
-
-  @override
   String get userVoice => '用户语音';
 
   @override
@@ -326,7 +343,7 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get saveApiKey => '保存 API 密钥';
 
   @override
-  String get apiKeySaved => 'API 密钥已保存。';
+  String get apiKeySaved => 'API 密钥保存成功';
 
   @override
   String get apiEndpoint => 'API 端点';
@@ -396,6 +413,47 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get view => '查看';
+
+  @override
+  String get close => '关闭';
+
+  @override
+  String get streamingMetrics => '流式传输指标';
+
+  @override
+  String get languageAndSupport => '语言与支持';
+
+  @override
+  String get saveAllSettings => '保存所有设置';
+
+  @override
+  String get allSettingsSaved => '所有连接设置已保存！';
+
+  @override
+  String get micChunkAccumulation => '麦克风数据块累积';
+
+  @override
+  String get immediateLowestLatency => '立即发送（最低延迟）';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× 批量';
+  }
+
+  @override
+  String get hintInstantSend => '1 = 立即发送';
+
+  @override
+  String get hintMaxBatch => '8 = 最大批量';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected => '仅在检测到声音时发送音频';
+
+  @override
+  String get savesBandwidth => '节省带宽。';
+
+  @override
+  String get soundDetection => '声音检测';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -457,12 +515,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get backBtn => '後置';
 
   @override
-  String get voiceLogs => '語音記錄';
-
-  @override
-  String get voiceLogsTooltip => '語音日誌';
-
-  @override
   String get settings => '設定';
 
   @override
@@ -496,12 +548,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get couldNotDeleteVoiceLog => '無法刪除語音記錄';
 
   @override
-  String get noVoiceLogsYet => '目前沒有語音記錄';
-
-  @override
-  String get couldNotLoadVoiceLogs => '無法載入語音記錄。';
-
-  @override
   String get userVoice => '使用者語音';
 
   @override
@@ -523,7 +569,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get saveApiKey => '儲存 API 金鑰';
 
   @override
-  String get apiKeySaved => 'API 金鑰已儲存。';
+  String get apiKeySaved => 'API 金鑰儲存成功';
 
   @override
   String get apiEndpoint => 'API 端點';
@@ -593,4 +639,45 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get view => '檢視';
+
+  @override
+  String get close => '關閉';
+
+  @override
+  String get streamingMetrics => '串流指標';
+
+  @override
+  String get languageAndSupport => '語言與支援';
+
+  @override
+  String get saveAllSettings => '儲存所有設定';
+
+  @override
+  String get allSettingsSaved => '所有連線設定已儲存！';
+
+  @override
+  String get micChunkAccumulation => '麥克風資料塊累積';
+
+  @override
+  String get immediateLowestLatency => '立即傳送（最低延遲）';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× 批次';
+  }
+
+  @override
+  String get hintInstantSend => '1 = 立即傳送';
+
+  @override
+  String get hintMaxBatch => '8 = 最大批次';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected => '僅在偵測到聲音時傳送音訊';
+
+  @override
+  String get savesBandwidth => '節省頻寬。';
+
+  @override
+  String get soundDetection => '聲音偵測';
 }

@@ -63,12 +63,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get backBtn => 'หลัง';
 
   @override
-  String get voiceLogs => 'บันทึกเสียง';
-
-  @override
-  String get voiceLogsTooltip => 'บันทึกเสียง';
-
-  @override
   String get settings => 'ตั้งค่า';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get couldNotDeleteVoiceLog => 'ไม่สามารถลบบันทึกเสียงได้';
 
   @override
-  String get noVoiceLogsYet => 'ยังไม่มีบันทึกเสียง';
-
-  @override
-  String get couldNotLoadVoiceLogs => 'ไม่สามารถโหลดบันทึกเสียงได้';
-
-  @override
   String get userVoice => 'เสียงผู้ใช้';
 
   @override
@@ -126,10 +114,10 @@ class AppLocalizationsTh extends AppLocalizations {
   String get apiKey => 'API Key';
 
   @override
-  String get saveApiKey => 'บันทึก API Key';
+  String get saveApiKey => 'บันทึกคีย์ API';
 
   @override
-  String get apiKeySaved => 'บันทึก API Key แล้ว';
+  String get apiKeySaved => 'บันทึกคีย์ API สำเร็จแล้ว';
 
   @override
   String get apiEndpoint => 'API Endpoint';
@@ -193,11 +181,53 @@ class AppLocalizationsTh extends AppLocalizations {
   String get termsOfService => 'เงื่อนไขการใช้งาน';
 
   @override
-  String get language => 'Language';
+  String get language => 'ภาษา';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => 'เลือกภาษา';
 
   @override
   String get view => 'ดู';
+
+  @override
+  String get close => 'ปิด';
+
+  @override
+  String get streamingMetrics => 'ตัวชี้วัดการสตรีม';
+
+  @override
+  String get languageAndSupport => 'ภาษาและการสนับสนุน';
+
+  @override
+  String get saveAllSettings => 'บันทึกการตั้งค่าทั้งหมด';
+
+  @override
+  String get allSettingsSaved => 'บันทึกการตั้งค่าการเชื่อมต่อทั้งหมดแล้ว!';
+
+  @override
+  String get micChunkAccumulation => 'การสะสมชุดข้อมูลไมค์';
+
+  @override
+  String get immediateLowestLatency => 'ทันที (ความหน่วงต่ำสุด)';
+
+  @override
+  String nxBatch(int n) {
+    return 'ชุด $n×';
+  }
+
+  @override
+  String get hintInstantSend => '1 = ส่งทันที';
+
+  @override
+  String get hintMaxBatch => '8 = ชุดสูงสุด';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'ส่งเสียงเมื่อตรวจพบเสียงเท่านั้น';
+
+  @override
+  String get savesBandwidth => 'ประหยัดแบนด์วิดท์';
+
+  @override
+  String get soundDetection => 'การตรวจจับเสียง';
 }

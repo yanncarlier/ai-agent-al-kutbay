@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../controllers/gemini_live_controller.dart';
+import '../l10n/app_localizations.dart';
 
 class StreamingMetricsScreen extends StatefulWidget {
   const StreamingMetricsScreen({super.key});
@@ -57,6 +58,7 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
     const labelStyle = TextStyle(color: Colors.white70, fontSize: 12);
     const valueStyle = TextStyle(
         color: _purple, fontSize: 13, fontWeight: FontWeight.bold);
@@ -74,9 +76,9 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
             Navigator.pop(context);
           },
         ),
-        title: const Text(
-          'Streaming Metrics',
-          style: TextStyle(
+        title: Text(
+          l10n.streamingMetrics,
+          style: const TextStyle(
             color: Colors.white,
             fontSize: 17,
             fontWeight: FontWeight.w600,
@@ -93,7 +95,7 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
       body: ListView(
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
         children: [
-          _sectionLabel('Mic Chunk Accumulation'),
+          _sectionLabel(l10n.micChunkAccumulation),
           _card(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -101,7 +103,7 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    const Text('Mic Chunk Accumulation', style: labelStyle),
+                    Text(l10n.micChunkAccumulation, style: labelStyle),
                     Text('$_micChunkAccumulation×', style: valueStyle),
                   ],
                 ),
@@ -120,8 +122,8 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
                     max: 8,
                     divisions: 7,
                     label: _micChunkAccumulation == 1
-                        ? 'Immediate (lowest latency)'
-                        : '$_micChunkAccumulation× batch',
+                        ? l10n.immediateLowestLatency
+                        : l10n.nxBatch(_micChunkAccumulation),
                     onChanged: (v) {
                       setState(() => _micChunkAccumulation = v.round());
                       _saveConfig();
@@ -130,9 +132,9 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: const [
-                    Text('1 = instant send', style: hintStyle),
-                    Text('8 = max batch', style: hintStyle),
+                  children: [
+                    Text(l10n.hintInstantSend, style: hintStyle),
+                    Text(l10n.hintMaxBatch, style: hintStyle),
                   ],
                 ),
               ],
@@ -141,16 +143,16 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
 
           const SizedBox(height: 32),
 
-          _sectionLabel('Sound Detection'),
+          _sectionLabel(l10n.soundDetection),
           _card(
             child: SwitchListTile(
               contentPadding: EdgeInsets.zero,
-              title: const Text(
-                'Send audio only when sound detected',
-                style: TextStyle(color: Colors.white70, fontSize: 13),
+              title: Text(
+                l10n.sendAudioOnlyWhenSoundDetected,
+                style: const TextStyle(color: Colors.white70, fontSize: 13),
               ),
-              subtitle: const Text(
-                'Saves bandwidth.',
+              subtitle: Text(
+                l10n.savesBandwidth,
                 style: hintStyle,
               ),
               value: _soundDetectionEnabled,

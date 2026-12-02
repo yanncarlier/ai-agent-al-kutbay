@@ -232,18 +232,6 @@ abstract class AppLocalizations {
   /// **'BACK'**
   String get backBtn;
 
-  /// No description provided for @voiceLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Voice Logs'**
-  String get voiceLogs;
-
-  /// No description provided for @voiceLogsTooltip.
-  ///
-  /// In en, this message translates to:
-  /// **'Voice logs'**
-  String get voiceLogsTooltip;
-
   /// No description provided for @settings.
   ///
   /// In en, this message translates to:
@@ -310,18 +298,6 @@ abstract class AppLocalizations {
   /// **'Could not delete voice log'**
   String get couldNotDeleteVoiceLog;
 
-  /// No description provided for @noVoiceLogsYet.
-  ///
-  /// In en, this message translates to:
-  /// **'No voice logs yet'**
-  String get noVoiceLogsYet;
-
-  /// No description provided for @couldNotLoadVoiceLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not load voice logs.'**
-  String get couldNotLoadVoiceLogs;
-
   /// No description provided for @userVoice.
   ///
   /// In en, this message translates to:
@@ -361,13 +337,13 @@ abstract class AppLocalizations {
   /// No description provided for @saveApiKey.
   ///
   /// In en, this message translates to:
-  /// **'Save API key'**
+  /// **'Save API Key'**
   String get saveApiKey;
 
   /// No description provided for @apiKeySaved.
   ///
   /// In en, this message translates to:
-  /// **'API key saved.'**
+  /// **'API Key saved successfully'**
   String get apiKeySaved;
 
   /// No description provided for @apiEndpoint.
@@ -507,6 +483,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'View'**
   String get view;
+
+  /// No description provided for @close.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get close;
+
+  /// No description provided for @streamingMetrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Streaming Metrics'**
+  String get streamingMetrics;
+
+  /// No description provided for @languageAndSupport.
+  ///
+  /// In en, this message translates to:
+  /// **'Language & Support'**
+  String get languageAndSupport;
+
+  /// No description provided for @saveAllSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Save All Settings'**
+  String get saveAllSettings;
+
+  /// No description provided for @allSettingsSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'All connection settings saved!'**
+  String get allSettingsSaved;
+
+  /// No description provided for @micChunkAccumulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Mic Chunk Accumulation'**
+  String get micChunkAccumulation;
+
+  /// No description provided for @immediateLowestLatency.
+  ///
+  /// In en, this message translates to:
+  /// **'Immediate (lowest latency)'**
+  String get immediateLowestLatency;
+
+  /// No description provided for @nxBatch.
+  ///
+  /// In en, this message translates to:
+  /// **'{n}× batch'**
+  String nxBatch(int n);
+
+  /// No description provided for @hintInstantSend.
+  ///
+  /// In en, this message translates to:
+  /// **'1 = instant send'**
+  String get hintInstantSend;
+
+  /// No description provided for @hintMaxBatch.
+  ///
+  /// In en, this message translates to:
+  /// **'8 = max batch'**
+  String get hintMaxBatch;
+
+  /// No description provided for @sendAudioOnlyWhenSoundDetected.
+  ///
+  /// In en, this message translates to:
+  /// **'Send audio only when sound detected'**
+  String get sendAudioOnlyWhenSoundDetected;
+
+  /// No description provided for @savesBandwidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Saves bandwidth.'**
+  String get savesBandwidth;
+
+  /// No description provided for @soundDetection.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound Detection'**
+  String get soundDetection;
 }
 
 class _AppLocalizationsDelegate

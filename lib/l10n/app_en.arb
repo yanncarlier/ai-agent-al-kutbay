@@ -18,8 +18,6 @@
   "talkBtn": "TALK",
   "frontBtn": "FRONT",
   "backBtn": "BACK",
-  "voiceLogs": "Voice Logs",
-  "voiceLogsTooltip": "Voice logs",
   "settings": "Settings",
   "cancel": "Cancel",
   "save": "Save",
@@ -31,8 +29,6 @@
   "deleteVoiceLog": "Delete voice log?",
   "voiceLogDeleted": "Voice log deleted",
   "couldNotDeleteVoiceLog": "Could not delete voice log",
-  "noVoiceLogsYet": "No voice logs yet",
-  "couldNotLoadVoiceLogs": "Could not load voice logs.",
   "userVoice": "User voice",
   "agentVoice": "Agent voice",
   "voiceRecording": "Voice recording",
@@ -63,5 +59,27 @@
   "termsOfService": "Terms of Service",
   "language": "Language",
   "selectLanguage": "Select language",
-  "view": "View"
+  "view": "View",
+  "close": "Close",
+  "streamingMetrics": "Streaming Metrics",
+  "languageAndSupport": "Language & Support",
+  "saveApiKey": "Save API Key",
+  "apiKeySaved": "API Key saved successfully",
+  "saveAllSettings": "Save All Settings",
+  "allSettingsSaved": "All connection settings saved!",
+  "micChunkAccumulation": "Mic Chunk Accumulation",
+  "immediateLowestLatency": "Immediate (lowest latency)",
+  "nxBatch": "{n}× batch",
+  "hintInstantSend": "1 = instant send",
+  "hintMaxBatch": "8 = max batch",
+  "sendAudioOnlyWhenSoundDetected": "Send audio only when sound detected",
+  "savesBandwidth": "Saves bandwidth.",
+  "@nxBatch": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "soundDetection": "Sound Detection"
 }

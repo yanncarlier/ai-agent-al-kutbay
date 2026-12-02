@@ -63,12 +63,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get backBtn => '背面';
 
   @override
-  String get voiceLogs => '音声ログ';
-
-  @override
-  String get voiceLogsTooltip => '音声ログ';
-
-  @override
   String get settings => '設定';
 
   @override
@@ -102,12 +96,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get couldNotDeleteVoiceLog => '音声ログを削除できませんでした';
 
   @override
-  String get noVoiceLogsYet => '音声ログはまだありません';
-
-  @override
-  String get couldNotLoadVoiceLogs => '音声ログを読み込めませんでした。';
-
-  @override
   String get userVoice => 'ユーザーの音声';
 
   @override
@@ -129,7 +117,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get saveApiKey => 'APIキーを保存';
 
   @override
-  String get apiKeySaved => 'APIキーが保存されました。';
+  String get apiKeySaved => 'APIキーを保存しました';
 
   @override
   String get apiEndpoint => 'APIエンドポイント';
@@ -192,11 +180,52 @@ class AppLocalizationsJa extends AppLocalizations {
   String get termsOfService => '利用規約';
 
   @override
-  String get language => 'Language';
+  String get language => '言語';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => '言語を選択';
 
   @override
   String get view => '表示';
+
+  @override
+  String get close => '閉じる';
+
+  @override
+  String get streamingMetrics => 'ストリーミング指標';
+
+  @override
+  String get languageAndSupport => '言語とサポート';
+
+  @override
+  String get saveAllSettings => 'すべての設定を保存';
+
+  @override
+  String get allSettingsSaved => 'すべての接続設定を保存しました！';
+
+  @override
+  String get micChunkAccumulation => 'マイクチャンク蓄積';
+
+  @override
+  String get immediateLowestLatency => '即時（最低レイテンシ）';
+
+  @override
+  String nxBatch(int n) {
+    return '$n× バッチ';
+  }
+
+  @override
+  String get hintInstantSend => '1 = 即時送信';
+
+  @override
+  String get hintMaxBatch => '8 = 最大バッチ';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected => '音を検出したときのみ音声を送信';
+
+  @override
+  String get savesBandwidth => '帯域幅を節約します。';
+
+  @override
+  String get soundDetection => 'サウンド検出';
 }

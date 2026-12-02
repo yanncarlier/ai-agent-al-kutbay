@@ -64,12 +64,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get backBtn => 'ЗАДНЯ';
 
   @override
-  String get voiceLogs => 'Голосові журнали';
-
-  @override
-  String get voiceLogsTooltip => 'Голосові журнали';
-
-  @override
   String get settings => 'Налаштування';
 
   @override
@@ -103,13 +97,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get couldNotDeleteVoiceLog => 'Не вдалося видалити голосовий журнал';
 
   @override
-  String get noVoiceLogsYet => 'Ще немає голосових журналів';
-
-  @override
-  String get couldNotLoadVoiceLogs =>
-      'Не вдалося завантажити голосові журнали.';
-
-  @override
   String get userVoice => 'Голос користувача';
 
   @override
@@ -128,10 +115,10 @@ class AppLocalizationsUk extends AppLocalizations {
   String get apiKey => 'Ключ API';
 
   @override
-  String get saveApiKey => 'Зберегти ключ API';
+  String get saveApiKey => 'Зберегти API-ключ';
 
   @override
-  String get apiKeySaved => 'Ключ API збережено.';
+  String get apiKeySaved => 'API-ключ успішно збережено';
 
   @override
   String get apiEndpoint => 'Кінцева точка API';
@@ -202,4 +189,46 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get view => 'Переглянути';
+
+  @override
+  String get close => 'Закрити';
+
+  @override
+  String get streamingMetrics => 'Метрики потокової передачі';
+
+  @override
+  String get languageAndSupport => 'Мова та підтримка';
+
+  @override
+  String get saveAllSettings => 'Зберегти всі налаштування';
+
+  @override
+  String get allSettingsSaved => 'Усі налаштування підключення збережено!';
+
+  @override
+  String get micChunkAccumulation => 'Накопичення фрагментів мікрофона';
+
+  @override
+  String get immediateLowestLatency => 'Негайно (мінімальна затримка)';
+
+  @override
+  String nxBatch(int n) {
+    return 'Пакет $n×';
+  }
+
+  @override
+  String get hintInstantSend => '1 = миттєва відправка';
+
+  @override
+  String get hintMaxBatch => '8 = максимальний пакет';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'Надсилати звук лише при виявленні звуку';
+
+  @override
+  String get savesBandwidth => 'Економить трафік.';
+
+  @override
+  String get soundDetection => 'Виявлення звуку';
 }

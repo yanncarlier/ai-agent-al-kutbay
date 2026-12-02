@@ -171,9 +171,9 @@ class _ConnectionsScreenState extends State<ConnectionsScreen> {
                   width: double.infinity,
                   child: ElevatedButton.icon(
                     icon: const Icon(Icons.key, size: 16, color: Colors.white),
-                    label: const Text(
-                      'Save API Key',
-                      style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
+                    label: Text(
+                      _l10n.saveApiKey,
+                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 13),
                     ),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: _purple.withValues(alpha: 0.2),
@@ -184,7 +184,7 @@ class _ConnectionsScreenState extends State<ConnectionsScreen> {
                     ),
                     onPressed: () {
                       _saveConfig();
-                      _showInfo('API Key saved successfully');
+                      _showInfo(_l10n.apiKeySaved);
                     },
                   ),
                 ),
@@ -244,9 +244,9 @@ class _ConnectionsScreenState extends State<ConnectionsScreen> {
             width: double.infinity,
             child: ElevatedButton.icon(
               icon: const Icon(Icons.save_rounded, color: Colors.white, size: 20),
-              label: const Text(
-                'Save All Settings',
-                style: TextStyle(
+              label: Text(
+                _l10n.saveAllSettings,
+                style: const TextStyle(
                   color: Colors.white,
                   fontSize: 15,
                   fontWeight: FontWeight.bold,
@@ -264,7 +264,7 @@ class _ConnectionsScreenState extends State<ConnectionsScreen> {
               ),
               onPressed: () {
                 _saveConfig();
-                _showInfo('All connection settings saved!');
+                _showInfo(_l10n.allSettingsSaved);
               },
             ),
           ),

@@ -63,12 +63,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get backBtn => 'DIETRO';
 
   @override
-  String get voiceLogs => 'Registri Vocali';
-
-  @override
-  String get voiceLogsTooltip => 'Registri vocali';
-
-  @override
   String get settings => 'Impostazioni';
 
   @override
@@ -103,12 +97,6 @@ class AppLocalizationsIt extends AppLocalizations {
       'Impossibile eliminare il registro vocale';
 
   @override
-  String get noVoiceLogsYet => 'Nessun registro vocale ancora';
-
-  @override
-  String get couldNotLoadVoiceLogs => 'Impossibile caricare i registri vocali.';
-
-  @override
   String get userVoice => 'Voce dell\'utente';
 
   @override
@@ -130,7 +118,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get saveApiKey => 'Salva chiave API';
 
   @override
-  String get apiKeySaved => 'Chiave API salvata.';
+  String get apiKeySaved => 'Chiave API salvata correttamente';
 
   @override
   String get apiEndpoint => 'Endpoint API';
@@ -194,11 +182,53 @@ class AppLocalizationsIt extends AppLocalizations {
   String get termsOfService => 'Termini di servizio';
 
   @override
-  String get language => 'Language';
+  String get language => 'Lingua';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => 'Seleziona lingua';
 
   @override
   String get view => 'Visualizza';
+
+  @override
+  String get close => 'Chiudi';
+
+  @override
+  String get streamingMetrics => 'Metriche di streaming';
+
+  @override
+  String get languageAndSupport => 'Lingua e assistenza';
+
+  @override
+  String get saveAllSettings => 'Salva tutte le impostazioni';
+
+  @override
+  String get allSettingsSaved => 'Impostazioni di connessione salvate!';
+
+  @override
+  String get micChunkAccumulation => 'Accumulo di chunk del microfono';
+
+  @override
+  String get immediateLowestLatency => 'Immediato (latenza minima)';
+
+  @override
+  String nxBatch(int n) {
+    return 'Batch $n×';
+  }
+
+  @override
+  String get hintInstantSend => '1 = invio immediato';
+
+  @override
+  String get hintMaxBatch => '8 = batch massimo';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'Invia audio solo quando viene rilevato un suono';
+
+  @override
+  String get savesBandwidth => 'Risparmia larghezza di banda.';
+
+  @override
+  String get soundDetection => 'Rilevamento suono';
 }

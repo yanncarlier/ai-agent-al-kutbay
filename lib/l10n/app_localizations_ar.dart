@@ -64,12 +64,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backBtn => 'خلفية';
 
   @override
-  String get voiceLogs => 'سجلات الصوت';
-
-  @override
-  String get voiceLogsTooltip => 'سجلات الصوت';
-
-  @override
   String get settings => 'الإعدادات';
 
   @override
@@ -103,12 +97,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get couldNotDeleteVoiceLog => 'تعذر حذف سجل الصوت';
 
   @override
-  String get noVoiceLogsYet => 'لا توجد سجلات صوتية بعد';
-
-  @override
-  String get couldNotLoadVoiceLogs => 'تعذر تحميل سجلات الصوت.';
-
-  @override
   String get userVoice => 'صوت المستخدم';
 
   @override
@@ -130,7 +118,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get saveApiKey => 'حفظ مفتاح API';
 
   @override
-  String get apiKeySaved => 'تم حفظ مفتاح API.';
+  String get apiKeySaved => 'تم حفظ مفتاح API بنجاح';
 
   @override
   String get apiEndpoint => 'نقطة نهاية API';
@@ -193,11 +181,53 @@ class AppLocalizationsAr extends AppLocalizations {
   String get termsOfService => 'شروط الخدمة';
 
   @override
-  String get language => 'Language';
+  String get language => 'اللغة';
 
   @override
-  String get selectLanguage => 'Select language';
+  String get selectLanguage => 'اختر اللغة';
 
   @override
   String get view => 'عرض';
+
+  @override
+  String get close => 'إغلاق';
+
+  @override
+  String get streamingMetrics => 'مقاييس البث';
+
+  @override
+  String get languageAndSupport => 'اللغة والدعم';
+
+  @override
+  String get saveAllSettings => 'حفظ جميع الإعدادات';
+
+  @override
+  String get allSettingsSaved => 'تم حفظ جميع إعدادات الاتصال!';
+
+  @override
+  String get micChunkAccumulation => 'تجميع مقاطع الميكروفون';
+
+  @override
+  String get immediateLowestLatency => 'فوري (أقل زمن استجابة)';
+
+  @override
+  String nxBatch(int n) {
+    return 'دُفعة ×$n';
+  }
+
+  @override
+  String get hintInstantSend => '1 = إرسال فوري';
+
+  @override
+  String get hintMaxBatch => '8 = أقصى تجميع';
+
+  @override
+  String get sendAudioOnlyWhenSoundDetected =>
+      'إرسال الصوت عند اكتشاف الصوت فقط';
+
+  @override
+  String get savesBandwidth => 'يوفر عرض النطاق الترددي.';
+
+  @override
+  String get soundDetection => 'اكتشاف الصوت';
 }
