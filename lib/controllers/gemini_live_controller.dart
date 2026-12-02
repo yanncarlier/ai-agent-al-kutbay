@@ -249,7 +249,10 @@ SPEAKER POLICY (highest priority, overrides everything else):
         "setup": {
           "model": fullModelPath,
           "generationConfig": {
-            "responseModalities": ["AUDIO"]
+            "responseModalities": ["AUDIO"],
+            // Disable internal reasoning for faster responses (verified
+            // accepted by this model over the Live API setup handshake).
+            "thinkingConfig": {"thinkingBudget": 0}
           },
           // Native audio models only output AUDIO; the official way to get
           // the answer as text is the output audio transcription feature.
@@ -309,7 +312,10 @@ SPEAKER POLICY (highest priority, overrides everything else):
         "setup": {
           "model": "models/$_modelName",
           "generationConfig": {
-            "responseModalities": ["AUDIO"]
+            "responseModalities": ["AUDIO"],
+            // Disable internal reasoning for faster responses (verified
+            // accepted by this model over the Live API setup handshake).
+            "thinkingConfig": {"thinkingBudget": 0}
           },
           // Native audio models only output AUDIO; the official way to get
           // the answer as text is the output audio transcription feature.
@@ -382,6 +388,10 @@ SPEAKER POLICY (highest priority, overrides everything else):
             if (modelTurn.containsKey('parts')) {
               final parts = modelTurn['parts'] as List;
               for (var part in parts) {
+                // Reasoning/thought parts are internal — never display them;
+                // only final answers reach the screen (via modelTurn text or
+                // outputTranscription below).
+                if (part['thought'] == true) continue;
                 // Text-modality models deliver the answer directly as text.
                 if (part.containsKey('text')) {
                   _appendAnswerText(part['text']);
