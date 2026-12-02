@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 import 'controllers/app_locale_controller.dart';
 import 'controllers/gemini_live_controller.dart';
 import 'l10n/app_localizations.dart';
-import 'views/initial_screen.dart';
+import 'views/home_view.dart';
 
 void main() async {
   debugPrint("AI Agent: Starting application...");
@@ -55,7 +55,7 @@ class MyApp extends StatelessWidget {
             seedColor: const Color(0xFFA855F7), brightness: Brightness.dark),
         useMaterial3: true,
       ),
-      home: const InitialScreen(),
+      home: const HomeView(),
     );
   }
 }

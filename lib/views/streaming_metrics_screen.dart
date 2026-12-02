@@ -150,7 +150,7 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
                 style: TextStyle(color: Colors.white70, fontSize: 13),
               ),
               subtitle: const Text(
-                'Saves bandwidth. Audio is always saved for transcript.',
+                'Saves bandwidth.',
                 style: hintStyle,
               ),
               value: _soundDetectionEnabled,

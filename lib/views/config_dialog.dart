@@ -15,7 +15,7 @@ class _ConfigDialogState extends State<ConfigDialog> {
   late AppLocalizations _l10n;
 
   static const _darkSurface = Color(0xFF1E1E1E);
-  static const _versionLabel = 'Version 1.3.0';
+  static const _versionLabel = 'Version 4.2.0';
 
   @override
   Widget build(BuildContext context) {

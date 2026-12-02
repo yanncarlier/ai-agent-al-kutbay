@@ -233,28 +233,6 @@ class _ConnectionsScreenState extends State<ConnectionsScreen> {
                     }
                   },
                 ),
-                const SizedBox(height: 16),
-                SizedBox(
-                  width: double.infinity,
-                  child: OutlinedButton.icon(
-                    icon: const Icon(Icons.refresh, size: 16, color: Colors.white70),
-                    label: const Text(
-                      'Load modules',
-                      style: TextStyle(color: Colors.white, fontSize: 13),
-                    ),
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: Colors.white,
-                      side: BorderSide(color: Colors.white.withValues(alpha: 0.2)),
-                      shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12)),
-                      padding: const EdgeInsets.symmetric(vertical: 12),
-                    ),
-                    onPressed: () {
-                      _saveConfig();
-                      _showInfo('Modules loaded successfully');
-                    },
-                  ),
-                ),
               ],
             ),
           ),

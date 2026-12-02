@@ -51,11 +51,12 @@ flutter_launcher_icons:
 
 flutter_native_splash:
   color: "#000000"
-  image: assets/al_kutbay_logo.png
 
-  # Critical override for Android 12+ compatibility
+  # Android 12+ always draws a splash icon; a fully transparent image keeps
+  # the splash visually empty. Omitting the image would fall back to the
+  # launcher icon.
   android_12:
-    image: assets/al_kutbay_logo.png
+    image: assets/splash_transparent.png
     color: "#000000"
 
 
