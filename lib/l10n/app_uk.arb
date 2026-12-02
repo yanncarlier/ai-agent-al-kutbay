@@ -44,5 +44,7 @@
   "hintMaxBatch": "8 = максимальний пакет",
   "sendAudioOnlyWhenSoundDetected": "Надсилати звук лише при виявленні звуку",
   "savesBandwidth": "Економить трафік.",
+  "silenceHoldTime": "Час утримання тиші",
+  "streamAfterSilenceHint": "Секунди продовження потокової передачі після припинення звуку",
   "soundDetection": "Виявлення звуку"
 }

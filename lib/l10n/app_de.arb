@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = Maximaler Stapel",
   "sendAudioOnlyWhenSoundDetected": "Audio nur bei erkanntem Ton senden",
   "savesBandwidth": "Spart Bandbreite.",
+  "silenceHoldTime": "Stille-Haltezeit",
+  "streamAfterSilenceHint": "Sekunden, die nach dem Ende des Tons weiter gestreamt wird",
   "soundDetection": "Tonerkennung",
   "language": "Sprache",
   "selectLanguage": "Sprache auswählen"

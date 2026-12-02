@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = أقصى تجميع",
   "sendAudioOnlyWhenSoundDetected": "إرسال الصوت عند اكتشاف الصوت فقط",
   "savesBandwidth": "يوفر عرض النطاق الترددي.",
+  "silenceHoldTime": "مدة احتفاظ الصمت",
+  "streamAfterSilenceHint": "عدد الثواني لمواصلة البث بعد توقف الصوت",
   "soundDetection": "اكتشاف الصوت",
   "language": "اللغة",
   "selectLanguage": "اختر اللغة"

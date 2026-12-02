@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = lote máximo",
   "sendAudioOnlyWhenSoundDetected": "Enviar audio solo cuando se detecte sonido",
   "savesBandwidth": "Ahorra ancho de banda.",
+  "silenceHoldTime": "Tiempo de espera de silencio",
+  "streamAfterSilenceHint": "Segundos que se sigue enviando audio tras dejar de oírse sonido",
   "soundDetection": "Detección de sonido",
   "language": "Idioma",
   "selectLanguage": "Seleccionar idioma"

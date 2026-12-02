@@ -43,10 +43,16 @@ class GeminiLiveController extends ChangeNotifier with WidgetsBindingObserver {
   /// Higher values batch audio → fewer WS messages but more delay.
   int _micChunkAccumulation = 1;
 
-  /// When enabled, audio is sent only when sound is detected. Off by default:
-  /// continuous streaming gives the server the full audio signal, which
-  /// detects end-of-speech faster and never clips quiet speech onsets.
-  bool _soundDetectionEnabled = false;
+  /// When enabled, audio is sent only when sound is detected (plus a hold
+  /// window of _silenceHoldSeconds after the last sound). On by default:
+  /// saves tokens and bandwidth during long silences.
+  bool _soundDetectionEnabled = true;
+
+  /// Sound-detection mode: keep streaming this many seconds after the last
+  /// detected sound before pausing the audio stream. The session stays
+  /// connected; streaming resumes automatically when sound returns. Saves
+  /// tokens and bandwidth during long silences.
+  int _silenceHoldSeconds = 4;
   // ────────────────────────────────────────────────────────────────────────
 
   String get apiKey => _apiKey;
@@ -60,6 +66,7 @@ class GeminiLiveController extends ChangeNotifier with WidgetsBindingObserver {
   bool get isTranslateMode => _useTranslateMode;
   int get micChunkAccumulation => _micChunkAccumulation;
   bool get soundDetectionEnabled => _soundDetectionEnabled;
+  int get silenceHoldSeconds => _silenceHoldSeconds;
   bool get isSoundDetected => _isSoundDetected;
   String get activeAgentPrompt =>
       _useTranslateMode ? _agentsTranslate : _agents;
@@ -100,6 +107,7 @@ SPEAKER POLICY (highest priority, overrides everything else):
     String? agentsTranslate,
     int? micChunkAccumulation,
     bool? soundDetectionEnabled,
+    int? silenceHoldSeconds,
   }) {
     if (apiKey != null) _apiKey = apiKey;
     if (modelName != null) _modelName = modelName;
@@ -114,6 +122,9 @@ SPEAKER POLICY (highest priority, overrides everything else):
     }
     if (soundDetectionEnabled != null) {
       _soundDetectionEnabled = soundDetectionEnabled;
+    }
+    if (silenceHoldSeconds != null && silenceHoldSeconds >= 1) {
+      _silenceHoldSeconds = silenceHoldSeconds;
     }
     notifyListeners();
   }
@@ -183,6 +194,14 @@ SPEAKER POLICY (highest priority, overrides everything else):
   // ── AUDIO DETECTION ─────────────────────────────────────────────────────
   bool _isSoundDetected = false;
   final SoundDetector _soundDetector = SoundDetector();
+
+  /// Last moment sound was detected; anchors the silence-hold window.
+  DateTime _lastSoundAt = DateTime(0);
+
+  /// True while the audio stream is paused because the silence-hold window
+  /// expired. The session itself stays connected; sending `audioStreamEnd`
+  /// once on this transition flushes the server's cached audio.
+  bool _silencePaused = false;
   // ────────────────────────────────────────────────────────────────────────
 
   // Getters
@@ -463,6 +482,8 @@ SPEAKER POLICY (highest priority, overrides everything else):
     _micTotalChunksSent = 0;
     _soundDetector.reset();
     _isSoundDetected = false;
+    _lastSoundAt = DateTime.now();
+    _silencePaused = false;
 
     try {
       if (await _recorder.hasPermission()) {
@@ -477,15 +498,31 @@ SPEAKER POLICY (highest priority, overrides everything else):
         _recorderSubscription = stream.listen((data) {
           // Check for sound detection
           final soundDetected = _soundDetector.detect(data);
+          if (soundDetected) _lastSoundAt = DateTime.now();
           if (soundDetected != _isSoundDetected) {
             _isSoundDetected = soundDetected;
             notifyListeners();
           }
 
-          // Send audio if active and (sound detection disabled OR sound detected)
+          // Sound-detection mode: stream while sound is present, and keep
+          // streaming for silenceHoldSeconds after the last sound before
+          // pausing. The session stays connected the whole time.
+          bool allowSend = true;
+          if (_soundDetectionEnabled) {
+            final holdExpired = DateTime.now()
+                .difference(_lastSoundAt)
+                .inSeconds >= _silenceHoldSeconds;
+            allowSend = soundDetected || !holdExpired;
+          }
+
+          // Send audio if active and allowed by the silence policy
           if (_state == GeminiState.active &&
               _directChannel != null &&
-              (!_soundDetectionEnabled || soundDetected)) {
+              allowSend) {
+            if (_silencePaused) {
+              _silencePaused = false;
+              debugPrint("AI Agent: Sound detected — resuming audio stream.");
+            }
             if (_micChunkAccumulation <= 1) {
               // Minimum latency: send every raw chunk immediately
               _sendMicChunk(Uint8List.fromList(data));
@@ -500,6 +537,18 @@ SPEAKER POLICY (highest priority, overrides everything else):
               }
             }
           } else {
+            // Silence exceeded the hold window (sound-detection mode only):
+            // pause the stream and tell the server once, so it flushes any
+            // cached audio. Resuming needs no extra signal.
+            if (_soundDetectionEnabled &&
+                _state == GeminiState.active &&
+                _directChannel != null &&
+                !_silencePaused) {
+              _silencePaused = true;
+              debugPrint(
+                  "AI Agent: Silence > $_silenceHoldSeconds s — audio stream paused (session stays open).");
+              _sendAudioStreamEnd();
+            }
             // Flush pending accumulation buffer if we stop being active
             if (_micAccumulationBuffer.isNotEmpty) {
               _micAccumulationBuffer.clear();
@@ -534,6 +583,17 @@ SPEAKER POLICY (highest priority, overrides everything else):
       }
     };
     _directChannel!.sink.add(jsonEncode(msg));
+  }
+
+  /// Tells the server the client paused the audio stream. Per the Live API
+  /// docs this is required when streaming stops for more than a second, so
+  /// the server flushes any cached audio. Sending can resume at any time.
+  void _sendAudioStreamEnd() {
+    _directChannel?.sink.add(
+      jsonEncode({
+        "realtimeInput": {"audioStreamEnd": true}
+      }),
+    );
   }
 
   Future<void> stopSession() async {

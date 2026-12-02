@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = lot maximum",
   "sendAudioOnlyWhenSoundDetected": "N'envoyer l'audio que lorsqu'un son est détecté",
   "savesBandwidth": "Économise la bande passante.",
+  "silenceHoldTime": "Durée de maintien en silence",
+  "streamAfterSilenceHint": "Secondes de streaming après la fin du son",
   "soundDetection": "Détection du son",
   "language": "Langue",
   "selectLanguage": "Sélectionner la langue"

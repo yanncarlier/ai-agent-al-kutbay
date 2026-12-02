@@ -376,6 +376,18 @@ abstract class AppLocalizations {
   /// **'Saves bandwidth.'**
   String get savesBandwidth;
 
+  /// No description provided for @silenceHoldTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Silence hold time'**
+  String get silenceHoldTime;
+
+  /// No description provided for @streamAfterSilenceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Seconds to keep streaming after sound stops'**
+  String get streamAfterSilenceHint;
+
   /// No description provided for @soundDetection.
   ///
   /// In en, this message translates to:

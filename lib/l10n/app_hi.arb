@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = अधिकतम बैच",
   "sendAudioOnlyWhenSoundDetected": "केवल ध्वनि पहचाने जाने पर ऑडियो भेजें",
   "savesBandwidth": "बैंडविड्थ बचाता है।",
+  "silenceHoldTime": "साइलेंस होल्ड समय",
+  "streamAfterSilenceHint": "ध्वनि रुकने के बाद स्ट्रीमिंग जारी रखने के सेकंड",
   "soundDetection": "ध्वनि पहचान",
   "language": "भाषा",
   "selectLanguage": "भाषा चुनें"

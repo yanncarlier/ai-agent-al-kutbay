@@ -44,5 +44,7 @@
   "hintMaxBatch": "8 = 最大批次",
   "sendAudioOnlyWhenSoundDetected": "僅在偵測到聲音時傳送音訊",
   "savesBandwidth": "節省頻寬。",
+  "silenceHoldTime": "靜音保持時間",
+  "streamAfterSilenceHint": "聲音停止後持續串流的秒數",
   "soundDetection": "聲音偵測"
 }

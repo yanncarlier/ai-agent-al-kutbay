@@ -137,6 +137,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get savesBandwidth => '节省带宽。';
 
   @override
+  String get silenceHoldTime => '靜音保持時間';
+
+  @override
+  String get streamAfterSilenceHint => '聲音停止後持續串流的秒數';
+
+  @override
   String get soundDetection => '声音检测';
 }
 
@@ -273,6 +279,12 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get savesBandwidth => '节省带宽。';
 
   @override
+  String get silenceHoldTime => '静音保持时间';
+
+  @override
+  String get streamAfterSilenceHint => '声音停止后持续推流的秒数';
+
+  @override
   String get soundDetection => '声音检测';
 }
 
@@ -407,6 +419,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get savesBandwidth => '節省頻寬。';
+
+  @override
+  String get silenceHoldTime => '靜音保持時間';
+
+  @override
+  String get streamAfterSilenceHint => '聲音停止後持續串流的秒數';
 
   @override
   String get soundDetection => '聲音偵測';

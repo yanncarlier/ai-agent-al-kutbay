@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = максимальный пакет",
   "sendAudioOnlyWhenSoundDetected": "Отправлять звук только при обнаружении звука",
   "savesBandwidth": "Экономит трафик.",
+  "silenceHoldTime": "Время удержания тишины",
+  "streamAfterSilenceHint": "Секунды продолжения потоковой передачи после прекращения звука",
   "soundDetection": "Обнаружение звука",
   "language": "Язык",
   "selectLanguage": "Выберите язык"

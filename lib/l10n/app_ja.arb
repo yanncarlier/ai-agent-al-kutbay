@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = 最大バッチ",
   "sendAudioOnlyWhenSoundDetected": "音を検出したときのみ音声を送信",
   "savesBandwidth": "帯域幅を節約します。",
+  "silenceHoldTime": "無音保持時間",
+  "streamAfterSilenceHint": "音が止まってから送信を続ける秒数",
   "soundDetection": "サウンド検出",
   "language": "言語",
   "selectLanguage": "言語を選択"

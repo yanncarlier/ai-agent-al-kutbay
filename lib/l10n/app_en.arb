@@ -44,6 +44,8 @@
   "hintMaxBatch": "8 = max batch",
   "sendAudioOnlyWhenSoundDetected": "Send audio only when sound detected",
   "savesBandwidth": "Saves bandwidth.",
+  "silenceHoldTime": "Silence hold time",
+  "streamAfterSilenceHint": "Seconds to keep streaming after sound stops",
   "@nxBatch": {
     "placeholders": {
       "n": {

@@ -13,6 +13,7 @@ class StreamingMetricsScreen extends StatefulWidget {
 class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
   late int _micChunkAccumulation;
   late bool _soundDetectionEnabled;
+  late int _silenceHoldSeconds;
 
   static const _purple = Color(0xFFA855F7);
   static const _darkBg = Color(0xFF121212);
@@ -24,12 +25,14 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
     final controller = context.read<GeminiLiveController>();
     _micChunkAccumulation = controller.micChunkAccumulation;
     _soundDetectionEnabled = controller.soundDetectionEnabled;
+    _silenceHoldSeconds = controller.silenceHoldSeconds;
   }
 
   void _saveConfig() {
     context.read<GeminiLiveController>().updateConfig(
           micChunkAccumulation: _micChunkAccumulation,
           soundDetectionEnabled: _soundDetectionEnabled,
+          silenceHoldSeconds: _silenceHoldSeconds,
         );
   }
 
@@ -164,6 +167,46 @@ class _StreamingMetricsScreenState extends State<StreamingMetricsScreen> {
               },
             ),
           ),
+
+          if (_soundDetectionEnabled) ...[
+            const SizedBox(height: 16),
+            _card(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text(l10n.silenceHoldTime, style: labelStyle),
+                      Text('$_silenceHoldSeconds s', style: valueStyle),
+                    ],
+                  ),
+                  SliderTheme(
+                    data: SliderThemeData(
+                      activeTrackColor: _purple,
+                      inactiveTrackColor: _purple.withValues(alpha: 0.2),
+                      thumbColor: _purple,
+                      overlayColor: _purple.withValues(alpha: 0.12),
+                      valueIndicatorColor: _purple,
+                      showValueIndicator: ShowValueIndicator.always,
+                    ),
+                    child: Slider(
+                      value: _silenceHoldSeconds.toDouble(),
+                      min: 1,
+                      max: 10,
+                      divisions: 9,
+                      label: '$_silenceHoldSeconds s',
+                      onChanged: (v) {
+                        setState(() => _silenceHoldSeconds = v.round());
+                        _saveConfig();
+                      },
+                    ),
+                  ),
+                  Text(l10n.streamAfterSilenceHint, style: hintStyle),
+                ],
+              ),
+            ),
+          ],
 
           const SizedBox(height: 40),
         ],

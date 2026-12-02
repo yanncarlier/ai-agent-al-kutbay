@@ -137,5 +137,11 @@ class AppLocalizationsKo extends AppLocalizations {
   String get savesBandwidth => '대역폭을 절약합니다.';
 
   @override
+  String get silenceHoldTime => '무음 유지 시간';
+
+  @override
+  String get streamAfterSilenceHint => '소리가 끝난 후 스트리밍을 유지하는 시간(초)';
+
+  @override
   String get soundDetection => '소리 감지';
 }

@@ -140,5 +140,12 @@ class AppLocalizationsUk extends AppLocalizations {
   String get savesBandwidth => 'Економить трафік.';
 
   @override
+  String get silenceHoldTime => 'Час утримання тиші';
+
+  @override
+  String get streamAfterSilenceHint =>
+      'Секунди продовження потокової передачі після припинення звуку';
+
+  @override
   String get soundDetection => 'Виявлення звуку';
 }

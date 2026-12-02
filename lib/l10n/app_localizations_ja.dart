@@ -137,5 +137,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get savesBandwidth => '帯域幅を節約します。';
 
   @override
+  String get silenceHoldTime => '無音保持時間';
+
+  @override
+  String get streamAfterSilenceHint => '音が止まってから送信を続ける秒数';
+
+  @override
   String get soundDetection => 'サウンド検出';
 }

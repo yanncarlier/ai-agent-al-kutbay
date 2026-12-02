@@ -139,5 +139,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get savesBandwidth => 'يوفر عرض النطاق الترددي.';
 
   @override
+  String get silenceHoldTime => 'مدة احتفاظ الصمت';
+
+  @override
+  String get streamAfterSilenceHint =>
+      'عدد الثواني لمواصلة البث بعد توقف الصوت';
+
+  @override
   String get soundDetection => 'اكتشاف الصوت';
 }

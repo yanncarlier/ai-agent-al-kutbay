@@ -140,5 +140,12 @@ class AppLocalizationsFr extends AppLocalizations {
   String get savesBandwidth => 'Économise la bande passante.';
 
   @override
+  String get silenceHoldTime => 'Durée de maintien en silence';
+
+  @override
+  String get streamAfterSilenceHint =>
+      'Secondes de streaming après la fin du son';
+
+  @override
   String get soundDetection => 'Détection du son';
 }

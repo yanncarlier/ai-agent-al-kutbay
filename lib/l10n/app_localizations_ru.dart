@@ -139,5 +139,12 @@ class AppLocalizationsRu extends AppLocalizations {
   String get savesBandwidth => 'Экономит трафик.';
 
   @override
+  String get silenceHoldTime => 'Время удержания тишины';
+
+  @override
+  String get streamAfterSilenceHint =>
+      'Секунды продолжения потоковой передачи после прекращения звука';
+
+  @override
   String get soundDetection => 'Обнаружение звука';
 }

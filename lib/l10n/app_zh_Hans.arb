@@ -44,5 +44,7 @@
   "hintMaxBatch": "8 = 最大批量",
   "sendAudioOnlyWhenSoundDetected": "仅在检测到声音时发送音频",
   "savesBandwidth": "节省带宽。",
+  "silenceHoldTime": "静音保持时间",
+  "streamAfterSilenceHint": "声音停止后持续推流的秒数",
   "soundDetection": "声音检测"
 }

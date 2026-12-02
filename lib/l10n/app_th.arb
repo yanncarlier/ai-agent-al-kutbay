@@ -42,6 +42,8 @@
   "hintMaxBatch": "8 = ชุดสูงสุด",
   "sendAudioOnlyWhenSoundDetected": "ส่งเสียงเมื่อตรวจพบเสียงเท่านั้น",
   "savesBandwidth": "ประหยัดแบนด์วิดท์",
+  "silenceHoldTime": "เวลารอหลังเสียงเงียบ",
+  "streamAfterSilenceHint": "จำนวนวินาทีที่ยังส่งเสียงต่อหลังเสียงหยุด",
   "soundDetection": "การตรวจจับเสียง",
   "language": "ภาษา",
   "selectLanguage": "เลือกภาษา"

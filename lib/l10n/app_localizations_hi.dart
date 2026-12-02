@@ -139,5 +139,12 @@ class AppLocalizationsHi extends AppLocalizations {
   String get savesBandwidth => 'बैंडविड्थ बचाता है।';
 
   @override
+  String get silenceHoldTime => 'साइलेंस होल्ड समय';
+
+  @override
+  String get streamAfterSilenceHint =>
+      'ध्वनि रुकने के बाद स्ट्रीमिंग जारी रखने के सेकंड';
+
+  @override
   String get soundDetection => 'ध्वनि पहचान';
 }
