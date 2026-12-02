@@ -649,3 +649,4 @@ ignore
 
 # Kotlin build sessions (transient)
 .kotlin/
+notes.md

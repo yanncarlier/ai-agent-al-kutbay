@@ -35,7 +35,7 @@ echo "Build complete: $APPBUNDLE_OUTPUT_DIR/${APP_NAME}_${VERSION}_${BUILD_NUMBE
 # flutter build apk --debug --dart-define-from-file=.env --build-name=$VERSION --build-number=$BUILD_NUMBER
 
 # Build a release APK with versioning. Uncomment the line below if you want to specify version and build number directly in the build command. Otherwise, it will use the default values from pubspec.yaml.
-#flutter build apk --release --split-per-abi --dart-define-from-file=.env --build-name=$VERSION --build-number=$BUILD_NUMBER
+flutter build apk --release --split-per-abi --dart-define-from-file=.env --build-name=$VERSION --build-number=$BUILD_NUMBER
 
 # If you want to specify the version and build number directly in the build command, you can uncomment the line above. Otherwise, it will use the default values from pubspec.yaml. 
 # flutter build apk --release --split-per-abi --build-name=3.0.0 --build-number=1 
