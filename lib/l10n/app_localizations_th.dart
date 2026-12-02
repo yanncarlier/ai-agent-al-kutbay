@@ -105,9 +105,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get noVoiceLogsYet => 'ยังไม่มีบันทึกเสียง';
 
   @override
-  String get couldNotOpenChatLogs => 'ไม่สามารถเปิดบันทึกแชทได้';
-
-  @override
   String get couldNotLoadVoiceLogs => 'ไม่สามารถโหลดบันทึกเสียงได้';
 
   @override
@@ -200,24 +197,6 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'บันทึกการสนทนา';
-
-  @override
-  String get noConversationLogsYet => 'ยังไม่มีบันทึกการสนทนา';
-
-  @override
-  String get couldNotLoadConversationLogs => 'โหลดบันทึกการสนทนาไม่สำเร็จ';
-
-  @override
-  String get deleteConversationLog => 'ลบบันทึกการสนทนา?';
-
-  @override
-  String get conversationLogDeleted => 'ลบบันทึกการสนทนาแล้ว';
-
-  @override
-  String get couldNotDeleteConversationLog => 'ลบบันทึกการสนทนาไม่สำเร็จ';
 
   @override
   String get view => 'ดู';

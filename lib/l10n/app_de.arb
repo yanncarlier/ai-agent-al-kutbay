@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Sprachprotokoll gelöscht",
   "couldNotDeleteVoiceLog": "Sprachprotokoll konnte nicht gelöscht werden",
   "noVoiceLogsYet": "Noch keine Sprachprotokolle",
-  "couldNotOpenChatLogs": "Chat-Protokolle konnten nicht geöffnet werden.",
   "couldNotLoadVoiceLogs": "Sprachprotokolle konnten nicht geladen werden.",
   "userVoice": "Benutzerstimme",
   "agentVoice": "Agentenstimme",
@@ -62,11 +61,5 @@
   "sendFeedback": "Feedback senden",
   "privacyPolicy": "Datenschutzrichtlinie",
   "termsOfService": "Nutzungsbedingungen",
-  "conversationLogs": "Konversationsprotokolle",
-  "noConversationLogsYet": "Noch keine Konversationsprotokolle",
-  "couldNotLoadConversationLogs": "Konversationsprotokolle konnten nicht geladen werden.",
-  "deleteConversationLog": "Konversationsprotokoll löschen?",
-  "conversationLogDeleted": "Konversationsprotokoll gelöscht",
-  "couldNotDeleteConversationLog": "Konversationsprotokoll konnte nicht gelöscht werden.",
   "view": "Anzeigen"
 }

@@ -105,9 +105,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get noVoiceLogsYet => '音声ログはまだありません';
 
   @override
-  String get couldNotOpenChatLogs => 'チャットログを開けませんでした。';
-
-  @override
   String get couldNotLoadVoiceLogs => '音声ログを読み込めませんでした。';
 
   @override
@@ -199,24 +196,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => '会話ログ';
-
-  @override
-  String get noConversationLogsYet => '会話ログはまだありません';
-
-  @override
-  String get couldNotLoadConversationLogs => '会話ログを読み込めませんでした。';
-
-  @override
-  String get deleteConversationLog => '会話ログを削除しますか？';
-
-  @override
-  String get conversationLogDeleted => '会話ログを削除しました';
-
-  @override
-  String get couldNotDeleteConversationLog => '会話ログを削除できませんでした。';
 
   @override
   String get view => '表示';

@@ -32,7 +32,6 @@
   "voiceLogDeleted": "ลบบันทึกเสียงแล้ว",
   "couldNotDeleteVoiceLog": "ไม่สามารถลบบันทึกเสียงได้",
   "noVoiceLogsYet": "ยังไม่มีบันทึกเสียง",
-  "couldNotOpenChatLogs": "ไม่สามารถเปิดบันทึกแชทได้",
   "couldNotLoadVoiceLogs": "ไม่สามารถโหลดบันทึกเสียงได้",
   "userVoice": "เสียงผู้ใช้",
   "agentVoice": "เสียงผู้ช่วย",
@@ -62,11 +61,5 @@
   "sendFeedback": "ส่งข้อเสนอแนะ",
   "privacyPolicy": "นโยบายความเป็นส่วนตัว",
   "termsOfService": "เงื่อนไขการใช้งาน",
-  "conversationLogs": "บันทึกการสนทนา",
-  "noConversationLogsYet": "ยังไม่มีบันทึกการสนทนา",
-  "couldNotLoadConversationLogs": "โหลดบันทึกการสนทนาไม่สำเร็จ",
-  "deleteConversationLog": "ลบบันทึกการสนทนา?",
-  "conversationLogDeleted": "ลบบันทึกการสนทนาแล้ว",
-  "couldNotDeleteConversationLog": "ลบบันทึกการสนทนาไม่สำเร็จ",
   "view": "ดู"
 }

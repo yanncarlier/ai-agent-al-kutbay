@@ -105,9 +105,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noVoiceLogsYet => 'No voice logs yet';
 
   @override
-  String get couldNotOpenChatLogs => 'Could not open chat logs.';
-
-  @override
   String get couldNotLoadVoiceLogs => 'Could not load voice logs.';
 
   @override
@@ -200,26 +197,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'Conversation Logs';
-
-  @override
-  String get noConversationLogsYet => 'No conversation logs yet';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'Could not load conversation logs.';
-
-  @override
-  String get deleteConversationLog => 'Delete conversation log?';
-
-  @override
-  String get conversationLogDeleted => 'Conversation log deleted';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'Could not delete conversation log.';
 
   @override
   String get view => 'View';

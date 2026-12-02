@@ -4,7 +4,6 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 import 'package:record/record.dart';
-import '../services/chat_export_service.dart';
 import '../services/sound_detector.dart';
 
 enum GeminiState { idle, connecting, active, error }
@@ -137,42 +136,14 @@ SPEAKER POLICY (highest priority, overrides everything else):
   }
 
   /// Finalizes the in-flight answer: moves it to [_answers] and logs it
-  /// once so the exported transcript contains the full sentence.
+  /// once it is a complete sentence.
   void _completeAnswer() {
     if (_pendingAnswer.isEmpty) return;
     _answers.add(_pendingAnswer);
     _addLog("Gemini (text): $_pendingAnswer");
     _pendingAnswer = '';
     notifyListeners();
-    // Persist immediately so the log survives even if the app is killed.
-    unawaited(_exportSessionTranscript());
   }
-
-  /// Writes the current transcript to the session's .txt file.
-  /// Safe to call repeatedly — it overwrites the same per-session file.
-  Future<void> _exportSessionTranscript() async {
-    if (!_hasUnsavedConversationLog) return;
-    final path = await _exportService.saveTranscript(
-      _transcript,
-      sessionStart: _sessionStartedAt,
-    );
-    if (path != null) {
-      _hasUnsavedConversationLog = false;
-      _lastSavedTranscriptPath = path;
-      debugPrint("AI Agent: Transcript saved → $path");
-    }
-  }
-  // ────────────────────────────────────────────────────────────────────────
-
-  // Chat export (text only — no voice recordings are saved)
-  final ChatExportService _exportService = ChatExportService();
-  String? _lastSavedTranscriptPath;
-
-  /// When this session started; derives the stable per-session file name so
-  /// incremental saves keep overwriting the same file instead of spamming
-  /// one file per answer.
-  DateTime? _sessionStartedAt;
-  bool _hasUnsavedConversationLog = false;
 
   GeminiLiveController() {
     WidgetsBinding.instance.addObserver(this);
@@ -209,9 +180,6 @@ SPEAKER POLICY (highest priority, overrides everything else):
   List<String> get transcript => _transcript;
   String? get lastError => _lastError;
 
-  /// Path of the most recently auto-saved transcript file (null if none yet).
-  String? get lastSavedTranscriptPath => _lastSavedTranscriptPath;
-
   // ── SESSION MANAGEMENT ─────────────────────────────────────────────────
 
   Future<void> startSession() async {
@@ -221,11 +189,9 @@ SPEAKER POLICY (highest priority, overrides everything else):
 
     debugPrint("AI Agent: startSession called using $_backendType");
     _state = GeminiState.connecting;
-    _sessionStartedAt = DateTime.now();
     _transcript.clear();
     _answers.clear();
     _pendingAnswer = '';
-    _hasUnsavedConversationLog = false;
     _lastError = null;
     _addLog("Initializing session...");
     notifyListeners();
@@ -564,14 +530,11 @@ SPEAKER POLICY (highest priority, overrides everything else):
     _directChannel?.sink.close();
     _directChannel = null;
 
-    // ── Auto-save transcript (text only) ─────────────────────────────────
-    await _exportSessionTranscript();
-
     notifyListeners();
   }
 
   void _addLog(String text) {
-    // Prefix every entry with [HH:mm:ss] for the saved .txt file
+    // Prefix every entry with [HH:mm:ss] for the console log and transcript.
     final now = DateTime.now();
     final hh = now.hour.toString().padLeft(2, '0');
     final mm = now.minute.toString().padLeft(2, '0');
@@ -579,24 +542,7 @@ SPEAKER POLICY (highest priority, overrides everything else):
     final entry = '[$hh:$mm:$ss] $text';
     debugPrint("AI Agent Log: $entry");
     _transcript.add(entry);
-    if (_isExportableLog(text)) {
-      _hasUnsavedConversationLog = true;
-    }
     notifyListeners();
-  }
-
-  bool _isExportableLog(String text) {
-    return text.startsWith('Sent text: ') ||
-        text.startsWith('Gemini (text): ') ||
-        (text.startsWith('Gemini: ') &&
-            !text.contains('Connection established') &&
-            !text.contains('Interrupted'));
-  }
-
-  /// Manually trigger a transcript save (e.g. from a UI "Save Chat" button).
-  /// Returns the saved file path, or null on failure.
-  Future<String?> saveTranscriptNow() {
-    return _exportSessionTranscript().then((_) => _lastSavedTranscriptPath);
   }
 
   @override

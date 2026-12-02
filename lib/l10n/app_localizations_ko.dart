@@ -105,9 +105,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get noVoiceLogsYet => '아직 음성 로그가 없습니다';
 
   @override
-  String get couldNotOpenChatLogs => '채팅 로그를 열 수 없습니다.';
-
-  @override
   String get couldNotLoadVoiceLogs => '음성 로그를 불러올 수 없습니다.';
 
   @override
@@ -199,24 +196,6 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => '대화 로그';
-
-  @override
-  String get noConversationLogsYet => '아직 대화 로그가 없습니다';
-
-  @override
-  String get couldNotLoadConversationLogs => '대화 로그를 불러올 수 없습니다.';
-
-  @override
-  String get deleteConversationLog => '대화 로그를 삭제할까요?';
-
-  @override
-  String get conversationLogDeleted => '대화 로그가 삭제되었습니다';
-
-  @override
-  String get couldNotDeleteConversationLog => '대화 로그를 삭제할 수 없습니다.';
 
   @override
   String get view => '보기';

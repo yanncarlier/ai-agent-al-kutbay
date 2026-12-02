@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Голосовая запись удалена",
   "couldNotDeleteVoiceLog": "Не удалось удалить голосовую запись",
   "noVoiceLogsYet": "Голосовых записей пока нет",
-  "couldNotOpenChatLogs": "Не удалось открыть журналы чата.",
   "couldNotLoadVoiceLogs": "Не удалось загрузить голосовые записи.",
   "userVoice": "Голос пользователя",
   "agentVoice": "Голос агента",
@@ -62,11 +61,5 @@
   "sendFeedback": "Отправить отзыв",
   "privacyPolicy": "Политика конфиденциальности",
   "termsOfService": "Условия обслуживания",
-  "conversationLogs": "Журналы разговоров",
-  "noConversationLogsYet": "Журналов разговоров пока нет",
-  "couldNotLoadConversationLogs": "Не удалось загрузить журналы разговоров.",
-  "deleteConversationLog": "Удалить журнал разговора?",
-  "conversationLogDeleted": "Журнал разговора удалён",
-  "couldNotDeleteConversationLog": "Не удалось удалить журнал разговора.",
   "view": "Просмотр"
 }

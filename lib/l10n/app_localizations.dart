@@ -316,12 +316,6 @@ abstract class AppLocalizations {
   /// **'No voice logs yet'**
   String get noVoiceLogsYet;
 
-  /// No description provided for @couldNotOpenChatLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not open chat logs.'**
-  String get couldNotOpenChatLogs;
-
   /// No description provided for @couldNotLoadVoiceLogs.
   ///
   /// In en, this message translates to:
@@ -507,42 +501,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Select language'**
   String get selectLanguage;
-
-  /// No description provided for @conversationLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Conversation Logs'**
-  String get conversationLogs;
-
-  /// No description provided for @noConversationLogsYet.
-  ///
-  /// In en, this message translates to:
-  /// **'No conversation logs yet'**
-  String get noConversationLogsYet;
-
-  /// No description provided for @couldNotLoadConversationLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not load conversation logs.'**
-  String get couldNotLoadConversationLogs;
-
-  /// No description provided for @deleteConversationLog.
-  ///
-  /// In en, this message translates to:
-  /// **'Delete conversation log?'**
-  String get deleteConversationLog;
-
-  /// No description provided for @conversationLogDeleted.
-  ///
-  /// In en, this message translates to:
-  /// **'Conversation log deleted'**
-  String get conversationLogDeleted;
-
-  /// No description provided for @couldNotDeleteConversationLog.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not delete conversation log.'**
-  String get couldNotDeleteConversationLog;
 
   /// No description provided for @view.
   ///

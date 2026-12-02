@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Voice log deleted",
   "couldNotDeleteVoiceLog": "Could not delete voice log",
   "noVoiceLogsYet": "No voice logs yet",
-  "couldNotOpenChatLogs": "Could not open chat logs.",
   "couldNotLoadVoiceLogs": "Could not load voice logs.",
   "userVoice": "User voice",
   "agentVoice": "Agent voice",
@@ -64,11 +63,5 @@
   "termsOfService": "Terms of Service",
   "language": "Language",
   "selectLanguage": "Select language",
-  "conversationLogs": "Conversation Logs",
-  "noConversationLogsYet": "No conversation logs yet",
-  "couldNotLoadConversationLogs": "Could not load conversation logs.",
-  "deleteConversationLog": "Delete conversation log?",
-  "conversationLogDeleted": "Conversation log deleted",
-  "couldNotDeleteConversationLog": "Could not delete conversation log.",
   "view": "View"
 }

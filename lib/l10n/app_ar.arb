@@ -32,7 +32,6 @@
   "voiceLogDeleted": "تم حذف سجل الصوت",
   "couldNotDeleteVoiceLog": "تعذر حذف سجل الصوت",
   "noVoiceLogsYet": "لا توجد سجلات صوتية بعد",
-  "couldNotOpenChatLogs": "تعذر فتح سجلات المحادثة.",
   "couldNotLoadVoiceLogs": "تعذر تحميل سجلات الصوت.",
   "userVoice": "صوت المستخدم",
   "agentVoice": "صوت الوكيل",
@@ -62,11 +61,5 @@
   "sendFeedback": "إرسال ملاحظات",
   "privacyPolicy": "سياسة الخصوصية",
   "termsOfService": "شروط الخدمة",
-  "conversationLogs": "سجلات المحادثات",
-  "noConversationLogsYet": "لا توجد سجلات محادثات بعد",
-  "couldNotLoadConversationLogs": "تعذّر تحميل سجلات المحادثات.",
-  "deleteConversationLog": "حذف سجل المحادثة؟",
-  "conversationLogDeleted": "تم حذف سجل المحادثة",
-  "couldNotDeleteConversationLog": "تعذّر حذف سجل المحادثة.",
   "view": "عرض"
 }

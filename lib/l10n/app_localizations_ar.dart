@@ -106,9 +106,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noVoiceLogsYet => 'لا توجد سجلات صوتية بعد';
 
   @override
-  String get couldNotOpenChatLogs => 'تعذر فتح سجلات المحادثة.';
-
-  @override
   String get couldNotLoadVoiceLogs => 'تعذر تحميل سجلات الصوت.';
 
   @override
@@ -200,24 +197,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'سجلات المحادثات';
-
-  @override
-  String get noConversationLogsYet => 'لا توجد سجلات محادثات بعد';
-
-  @override
-  String get couldNotLoadConversationLogs => 'تعذّر تحميل سجلات المحادثات.';
-
-  @override
-  String get deleteConversationLog => 'حذف سجل المحادثة؟';
-
-  @override
-  String get conversationLogDeleted => 'تم حذف سجل المحادثة';
-
-  @override
-  String get couldNotDeleteConversationLog => 'تعذّر حذف سجل المحادثة.';
 
   @override
   String get view => 'عرض';

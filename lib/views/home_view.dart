@@ -3,7 +3,6 @@ import 'package:provider/provider.dart';
 import '../controllers/gemini_live_controller.dart';
 import '../l10n/app_localizations.dart';
 import 'config_dialog.dart';
-import 'conversation_logs_view.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -239,24 +238,6 @@ class _HomeViewState extends State<HomeView>
               ),
             ],
           ),
-        ),
-        IconButton(
-          tooltip: l10n.conversationLogs,
-          icon: const Icon(Icons.article_outlined, color: Colors.white70),
-          style: IconButton.styleFrom(
-            backgroundColor: Colors.white.withValues(alpha: 0.05),
-            padding: const EdgeInsets.all(10),
-          ),
-          onPressed: () async {
-            final navigator = Navigator.of(context);
-            await controller.stopSession();
-            if (!mounted) return;
-            navigator.push(
-              MaterialPageRoute<void>(
-                builder: (context) => ConversationLogsView(),
-              ),
-            );
-          },
         ),
         const SizedBox(width: 8),
         // Quick Settings / Config Button

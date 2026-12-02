@@ -32,7 +32,6 @@
   "voiceLogDeleted": "वॉइस लॉग हटा दिया गया",
   "couldNotDeleteVoiceLog": "वॉइस लॉग हटाया नहीं जा सका",
   "noVoiceLogsYet": "अभी तक कोई वॉइस लॉग नहीं",
-  "couldNotOpenChatLogs": "चैट लॉग खोले नहीं जा सके।",
   "couldNotLoadVoiceLogs": "वॉइस लॉग लोड नहीं हो सके।",
   "userVoice": "उपयोगकर्ता की आवाज़",
   "agentVoice": "एजेंट की आवाज़",
@@ -62,11 +61,5 @@
   "sendFeedback": "फ़ीडबैक भेजें",
   "privacyPolicy": "गोपनीयता नीति",
   "termsOfService": "सेवा की शर्तें",
-  "conversationLogs": "बातचीत लॉग",
-  "noConversationLogsYet": "अभी कोई बातचीत लॉग नहीं है",
-  "couldNotLoadConversationLogs": "बातचीत लॉग लोड नहीं किए जा सके।",
-  "deleteConversationLog": "बातचीत लॉग हटाएं?",
-  "conversationLogDeleted": "बातचीत लॉग हटा दिया गया",
-  "couldNotDeleteConversationLog": "बातचीत लॉग हटाया नहीं जा सका।",
   "view": "देखें"
 }

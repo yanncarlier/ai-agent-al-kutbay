@@ -32,7 +32,6 @@
   "voiceLogDeleted": "语音记录已删除",
   "couldNotDeleteVoiceLog": "无法删除语音记录",
   "noVoiceLogsYet": "暂无语音记录",
-  "couldNotOpenChatLogs": "无法打开聊天记录。",
   "couldNotLoadVoiceLogs": "无法加载语音记录。",
   "userVoice": "用户语音",
   "agentVoice": "助手语音",
@@ -64,11 +63,5 @@
   "termsOfService": "服务条款",
   "language": "语言",
   "selectLanguage": "选择语言",
-  "conversationLogs": "对话记录",
-  "noConversationLogsYet": "暂无对话记录",
-  "couldNotLoadConversationLogs": "无法加载对话记录。",
-  "deleteConversationLog": "删除对话记录？",
-  "conversationLogDeleted": "对话记录已删除",
-  "couldNotDeleteConversationLog": "无法删除对话记录。",
   "view": "查看"
 }

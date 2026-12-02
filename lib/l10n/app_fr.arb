@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Journal vocal supprimé",
   "couldNotDeleteVoiceLog": "Impossible de supprimer le journal vocal",
   "noVoiceLogsYet": "Aucun journal vocal pour le moment",
-  "couldNotOpenChatLogs": "Impossible d'ouvrir les journaux de discussion.",
   "couldNotLoadVoiceLogs": "Impossible de charger les journaux vocaux.",
   "userVoice": "Voix de l'utilisateur",
   "agentVoice": "Voix de l'agent",
@@ -62,11 +61,5 @@
   "sendFeedback": "Envoyer des commentaires",
   "privacyPolicy": "Politique de confidentialité",
   "termsOfService": "Conditions d'utilisation",
-  "conversationLogs": "Journaux de conversation",
-  "noConversationLogsYet": "Aucun journal de conversation pour le moment",
-  "couldNotLoadConversationLogs": "Impossible de charger les journaux de conversation.",
-  "deleteConversationLog": "Supprimer le journal de conversation ?",
-  "conversationLogDeleted": "Journal de conversation supprimé",
-  "couldNotDeleteConversationLog": "Impossible de supprimer le journal de conversation.",
   "view": "Afficher"
 }

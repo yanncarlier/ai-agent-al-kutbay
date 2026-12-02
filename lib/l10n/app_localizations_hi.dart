@@ -105,9 +105,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get noVoiceLogsYet => 'अभी तक कोई वॉइस लॉग नहीं';
 
   @override
-  String get couldNotOpenChatLogs => 'चैट लॉग खोले नहीं जा सके।';
-
-  @override
   String get couldNotLoadVoiceLogs => 'वॉइस लॉग लोड नहीं हो सके।';
 
   @override
@@ -200,24 +197,6 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'बातचीत लॉग';
-
-  @override
-  String get noConversationLogsYet => 'अभी कोई बातचीत लॉग नहीं है';
-
-  @override
-  String get couldNotLoadConversationLogs => 'बातचीत लॉग लोड नहीं किए जा सके।';
-
-  @override
-  String get deleteConversationLog => 'बातचीत लॉग हटाएं?';
-
-  @override
-  String get conversationLogDeleted => 'बातचीत लॉग हटा दिया गया';
-
-  @override
-  String get couldNotDeleteConversationLog => 'बातचीत लॉग हटाया नहीं जा सका।';
 
   @override
   String get view => 'देखें';

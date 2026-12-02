@@ -107,10 +107,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get noVoiceLogsYet => 'Aucun journal vocal pour le moment';
 
   @override
-  String get couldNotOpenChatLogs =>
-      'Impossible d\'ouvrir les journaux de discussion.';
-
-  @override
   String get couldNotLoadVoiceLogs =>
       'Impossible de charger les journaux vocaux.';
 
@@ -204,27 +200,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'Journaux de conversation';
-
-  @override
-  String get noConversationLogsYet =>
-      'Aucun journal de conversation pour le moment';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'Impossible de charger les journaux de conversation.';
-
-  @override
-  String get deleteConversationLog => 'Supprimer le journal de conversation ?';
-
-  @override
-  String get conversationLogDeleted => 'Journal de conversation supprimé';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'Impossible de supprimer le journal de conversation.';
 
   @override
   String get view => 'Afficher';

@@ -105,9 +105,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noVoiceLogsYet => '暂无语音记录';
 
   @override
-  String get couldNotOpenChatLogs => '无法打开聊天记录。';
-
-  @override
   String get couldNotLoadVoiceLogs => '无法加载语音记录。';
 
   @override
@@ -199,24 +196,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get selectLanguage => '选择语言';
-
-  @override
-  String get conversationLogs => '对话记录';
-
-  @override
-  String get noConversationLogsYet => '暂无对话记录';
-
-  @override
-  String get couldNotLoadConversationLogs => '无法加载对话记录。';
-
-  @override
-  String get deleteConversationLog => '删除对话记录？';
-
-  @override
-  String get conversationLogDeleted => '对话记录已删除';
-
-  @override
-  String get couldNotDeleteConversationLog => '无法删除对话记录。';
 
   @override
   String get view => '查看';
@@ -323,9 +302,6 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get noVoiceLogsYet => '暂无语音记录';
 
   @override
-  String get couldNotOpenChatLogs => '无法打开聊天记录。';
-
-  @override
   String get couldNotLoadVoiceLogs => '无法加载语音记录。';
 
   @override
@@ -417,24 +393,6 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get selectLanguage => '选择语言';
-
-  @override
-  String get conversationLogs => '对话记录';
-
-  @override
-  String get noConversationLogsYet => '暂无对话记录';
-
-  @override
-  String get couldNotLoadConversationLogs => '无法加载对话记录。';
-
-  @override
-  String get deleteConversationLog => '删除对话记录？';
-
-  @override
-  String get conversationLogDeleted => '对话记录已删除';
-
-  @override
-  String get couldNotDeleteConversationLog => '无法删除对话记录。';
 
   @override
   String get view => '查看';
@@ -541,9 +499,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get noVoiceLogsYet => '目前沒有語音記錄';
 
   @override
-  String get couldNotOpenChatLogs => '無法開啟聊天記錄。';
-
-  @override
   String get couldNotLoadVoiceLogs => '無法載入語音記錄。';
 
   @override
@@ -635,24 +590,6 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get selectLanguage => '選擇語言';
-
-  @override
-  String get conversationLogs => '對話記錄';
-
-  @override
-  String get noConversationLogsYet => '尚無對話記錄';
-
-  @override
-  String get couldNotLoadConversationLogs => '無法載入對話記錄。';
-
-  @override
-  String get deleteConversationLog => '刪除對話記錄？';
-
-  @override
-  String get conversationLogDeleted => '對話記錄已刪除';
-
-  @override
-  String get couldNotDeleteConversationLog => '無法刪除對話記錄。';
 
   @override
   String get view => '檢視';

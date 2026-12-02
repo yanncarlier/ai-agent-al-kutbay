@@ -32,7 +32,6 @@
   "voiceLogDeleted": "音声ログが削除されました",
   "couldNotDeleteVoiceLog": "音声ログを削除できませんでした",
   "noVoiceLogsYet": "音声ログはまだありません",
-  "couldNotOpenChatLogs": "チャットログを開けませんでした。",
   "couldNotLoadVoiceLogs": "音声ログを読み込めませんでした。",
   "userVoice": "ユーザーの音声",
   "agentVoice": "エージェントの音声",
@@ -62,11 +61,5 @@
   "sendFeedback": "フィードバックを送信",
   "privacyPolicy": "プライバシーポリシー",
   "termsOfService": "利用規約",
-  "conversationLogs": "会話ログ",
-  "noConversationLogsYet": "会話ログはまだありません",
-  "couldNotLoadConversationLogs": "会話ログを読み込めませんでした。",
-  "deleteConversationLog": "会話ログを削除しますか？",
-  "conversationLogDeleted": "会話ログを削除しました",
-  "couldNotDeleteConversationLog": "会話ログを削除できませんでした。",
   "view": "表示"
 }

@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Registro de voz eliminado",
   "couldNotDeleteVoiceLog": "No se pudo eliminar el registro de voz",
   "noVoiceLogsYet": "Aún no hay registros de voz",
-  "couldNotOpenChatLogs": "No se pudieron abrir los registros de chat.",
   "couldNotLoadVoiceLogs": "No se pudieron cargar los registros de voz.",
   "userVoice": "Voz del usuario",
   "agentVoice": "Voz del agente",
@@ -62,11 +61,5 @@
   "sendFeedback": "Enviar comentarios",
   "privacyPolicy": "Política de privacidad",
   "termsOfService": "Términos de servicio",
-  "conversationLogs": "Registros de conversación",
-  "noConversationLogsYet": "Aún no hay registros de conversación",
-  "couldNotLoadConversationLogs": "No se pudieron cargar los registros de conversación.",
-  "deleteConversationLog": "¿Eliminar registro de conversación?",
-  "conversationLogDeleted": "Registro de conversación eliminado",
-  "couldNotDeleteConversationLog": "No se pudo eliminar el registro de conversación.",
   "view": "Ver"
 }

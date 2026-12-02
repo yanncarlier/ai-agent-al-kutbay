@@ -105,10 +105,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get noVoiceLogsYet => 'Aún no hay registros de voz';
 
   @override
-  String get couldNotOpenChatLogs =>
-      'No se pudieron abrir los registros de chat.';
-
-  @override
   String get couldNotLoadVoiceLogs =>
       'No se pudieron cargar los registros de voz.';
 
@@ -202,26 +198,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'Registros de conversación';
-
-  @override
-  String get noConversationLogsYet => 'Aún no hay registros de conversación';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'No se pudieron cargar los registros de conversación.';
-
-  @override
-  String get deleteConversationLog => '¿Eliminar registro de conversación?';
-
-  @override
-  String get conversationLogDeleted => 'Registro de conversación eliminado';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'No se pudo eliminar el registro de conversación.';
 
   @override
   String get view => 'Ver';

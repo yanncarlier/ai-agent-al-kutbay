@@ -32,7 +32,6 @@
   "voiceLogDeleted": "Голосовий журнал видалено",
   "couldNotDeleteVoiceLog": "Не вдалося видалити голосовий журнал",
   "noVoiceLogsYet": "Ще немає голосових журналів",
-  "couldNotOpenChatLogs": "Не вдалося відкрити журнали чату.",
   "couldNotLoadVoiceLogs": "Не вдалося завантажити голосові журнали.",
   "userVoice": "Голос користувача",
   "agentVoice": "Голос агента",
@@ -64,11 +63,5 @@
   "termsOfService": "Умови використання",
   "language": "Мова",
   "selectLanguage": "Вибрати мову",
-  "conversationLogs": "Журнали розмов",
-  "noConversationLogsYet": "Журналів розмов ще немає",
-  "couldNotLoadConversationLogs": "Не вдалося завантажити журнали розмов.",
-  "deleteConversationLog": "Видалити журнал розмови?",
-  "conversationLogDeleted": "Журнал розмови видалено",
-  "couldNotDeleteConversationLog": "Не вдалося видалити журнал розмови.",
   "view": "Переглянути"
 }

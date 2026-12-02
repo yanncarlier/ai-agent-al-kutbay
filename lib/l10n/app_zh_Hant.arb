@@ -32,7 +32,6 @@
   "voiceLogDeleted": "語音記錄已刪除",
   "couldNotDeleteVoiceLog": "無法刪除語音記錄",
   "noVoiceLogsYet": "目前沒有語音記錄",
-  "couldNotOpenChatLogs": "無法開啟聊天記錄。",
   "couldNotLoadVoiceLogs": "無法載入語音記錄。",
   "userVoice": "使用者語音",
   "agentVoice": "代理/助手語音",
@@ -64,11 +63,5 @@
   "termsOfService": "服務條款",
   "language": "語言",
   "selectLanguage": "選擇語言",
-  "conversationLogs": "對話記錄",
-  "noConversationLogsYet": "尚無對話記錄",
-  "couldNotLoadConversationLogs": "無法載入對話記錄。",
-  "deleteConversationLog": "刪除對話記錄？",
-  "conversationLogDeleted": "對話記錄已刪除",
-  "couldNotDeleteConversationLog": "無法刪除對話記錄。",
   "view": "檢視"
 }

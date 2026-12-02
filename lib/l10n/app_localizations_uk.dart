@@ -106,9 +106,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get noVoiceLogsYet => 'Ще немає голосових журналів';
 
   @override
-  String get couldNotOpenChatLogs => 'Не вдалося відкрити журнали чату.';
-
-  @override
   String get couldNotLoadVoiceLogs =>
       'Не вдалося завантажити голосові журнали.';
 
@@ -202,26 +199,6 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Вибрати мову';
-
-  @override
-  String get conversationLogs => 'Журнали розмов';
-
-  @override
-  String get noConversationLogsYet => 'Журналів розмов ще немає';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'Не вдалося завантажити журнали розмов.';
-
-  @override
-  String get deleteConversationLog => 'Видалити журнал розмови?';
-
-  @override
-  String get conversationLogDeleted => 'Журнал розмови видалено';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'Не вдалося видалити журнал розмови.';
 
   @override
   String get view => 'Переглянути';

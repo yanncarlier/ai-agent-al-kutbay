@@ -106,10 +106,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get noVoiceLogsYet => 'Noch keine Sprachprotokolle';
 
   @override
-  String get couldNotOpenChatLogs =>
-      'Chat-Protokolle konnten nicht geöffnet werden.';
-
-  @override
   String get couldNotLoadVoiceLogs =>
       'Sprachprotokolle konnten nicht geladen werden.';
 
@@ -203,26 +199,6 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'Konversationsprotokolle';
-
-  @override
-  String get noConversationLogsYet => 'Noch keine Konversationsprotokolle';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'Konversationsprotokolle konnten nicht geladen werden.';
-
-  @override
-  String get deleteConversationLog => 'Konversationsprotokoll löschen?';
-
-  @override
-  String get conversationLogDeleted => 'Konversationsprotokoll gelöscht';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'Konversationsprotokoll konnte nicht gelöscht werden.';
 
   @override
   String get view => 'Anzeigen';

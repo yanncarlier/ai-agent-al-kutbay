@@ -32,7 +32,6 @@
   "voiceLogDeleted": "음성 로그가 삭제되었습니다",
   "couldNotDeleteVoiceLog": "음성 로그를 삭제할 수 없습니다",
   "noVoiceLogsYet": "아직 음성 로그가 없습니다",
-  "couldNotOpenChatLogs": "채팅 로그를 열 수 없습니다.",
   "couldNotLoadVoiceLogs": "음성 로그를 불러올 수 없습니다.",
   "userVoice": "사용자 음성",
   "agentVoice": "에이전트 음성",
@@ -62,11 +61,5 @@
   "sendFeedback": "피드백 보내기",
   "privacyPolicy": "개인정보 처리방침",
   "termsOfService": "서비스 이용약관",
-  "conversationLogs": "대화 로그",
-  "noConversationLogsYet": "아직 대화 로그가 없습니다",
-  "couldNotLoadConversationLogs": "대화 로그를 불러올 수 없습니다.",
-  "deleteConversationLog": "대화 로그를 삭제할까요?",
-  "conversationLogDeleted": "대화 로그가 삭제되었습니다",
-  "couldNotDeleteConversationLog": "대화 로그를 삭제할 수 없습니다.",
   "view": "보기"
 }

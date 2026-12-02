@@ -106,10 +106,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get noVoiceLogsYet => 'Nessun registro vocale ancora';
 
   @override
-  String get couldNotOpenChatLogs =>
-      'Impossibile aprire i registri della chat.';
-
-  @override
   String get couldNotLoadVoiceLogs => 'Impossibile caricare i registri vocali.';
 
   @override
@@ -202,26 +198,6 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get conversationLogs => 'Registri di conversazione';
-
-  @override
-  String get noConversationLogsYet => 'Nessun registro di conversazione ancora';
-
-  @override
-  String get couldNotLoadConversationLogs =>
-      'Impossibile caricare i registri di conversazione.';
-
-  @override
-  String get deleteConversationLog => 'Eliminare il registro di conversazione?';
-
-  @override
-  String get conversationLogDeleted => 'Registro di conversazione eliminato';
-
-  @override
-  String get couldNotDeleteConversationLog =>
-      'Impossibile eliminare il registro di conversazione.';
 
   @override
   String get view => 'Visualizza';
