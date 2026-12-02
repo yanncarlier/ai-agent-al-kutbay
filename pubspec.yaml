@@ -1,0 +1,86 @@
+name: ai_agent_al_kutbay
+description: >
+  ai_agent_al_kutbay: A real-time AI agent built for the Gemini AI Agent Challenge.
+  Listens to a live voice conversation and answers questions in text on screen.
+# version: 3.3.0+4
+version: 4.2.0+13
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+environment:
+  sdk: '>=3.5.0 <4.0.0' # Aligned with the 2026 Dart standards
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- CORE GOOGLE & AI STACK ---
+  # Connects directly to Gemini Live API via WebSocket (no Firebase needed).
+  google_generative_ai: ^0.4.7
+
+  # --- VOICE CAPABILITIES ---
+  # Streams microphone audio to the Gemini Live API in real time.
+  record: ^6.2.0
+  permission_handler: ^12.0.1
+
+  # --- UI & STATE MANAGEMENT ---
+  # Helps maintain a "Clean Agentic" architecture.
+  provider: ^6.1.5+1
+  # google_fonts removed: SpaceGrotesk is now bundled locally in assets/fonts/
+
+  # --- UTILITIES ---
+  path_provider: ^2.1.3
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+  web_socket_channel: ^3.0.3
+  shared_preferences: ^2.3.0
+  url_launcher: ^6.1.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0 # Ensures code quality for the GitHub repo submission
+  flutter_launcher_icons: "^0.13.1"
+  flutter_native_splash: ^2.4.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/al_kutbay_logo.png"
+  min_sdk_android: 21 # Required for adaptive icons
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/al_kutbay_logo.png
+
+  # Critical override for Android 12+ compatibility
+  android_12:
+    image: assets/al_kutbay_logo.png
+    color: "#000000"
+
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/
+
+  fonts:
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk-Light.ttf
+          weight: 300
+        - asset: assets/fonts/SpaceGrotesk-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/SpaceGrotesk-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SpaceGrotesk-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/SpaceGrotesk-Bold.ttf
+          weight: 700
+
+
+# PROJECT ARCHITECTURE NOTE:
+# This project uses the Gemini Live API via direct WebSocket connections.
+# Supports two backends: Direct (Google AI Studio) and Vertex AI (regional).
+# The lowest-latency region for Thailand is asia-southeast1 (Singapore).

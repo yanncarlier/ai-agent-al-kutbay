@@ -1,0 +1,224 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Hindi (`hi`).
+class AppLocalizationsHi extends AppLocalizations {
+  AppLocalizationsHi([String locale = 'hi']) : super(locale);
+
+  @override
+  String get appTitle => 'Al-kutbay';
+
+  @override
+  String get proBadge => 'PRO';
+
+  @override
+  String get geminiLiveActive => 'LIVE ACTIVE';
+
+  @override
+  String get connecting => 'कनेक्ट हो रहा है...';
+
+  @override
+  String get standbyMode => 'STANDBY';
+
+  @override
+  String get geminiIsWatching => 'देख रहा है';
+
+  @override
+  String get visionReady => 'विज़न तैयार';
+
+  @override
+  String get geminiLiveOn => 'LIVE चालू है';
+
+  @override
+  String get sayHello => 'बात शुरू करने के लिए हैलो बोलें';
+
+  @override
+  String get establishingConnection => 'सुरक्षित कनेक्शन स्थापित हो रहा है';
+
+  @override
+  String get connectingToGemini => 'Live API से कनेक्ट हो रहा है...';
+
+  @override
+  String get tapToInitialize => 'शुरू करने के लिए टैप करें';
+
+  @override
+  String get startRealtime => 'अपना रीयल-टाइम मल्टीमोडल AI शुरू करें';
+
+  @override
+  String get connectBtn => 'कनेक्ट';
+
+  @override
+  String get listenBtn => 'सुनें';
+
+  @override
+  String get talkBtn => 'बोलें';
+
+  @override
+  String get frontBtn => 'सामने';
+
+  @override
+  String get backBtn => 'पीछे';
+
+  @override
+  String get voiceLogs => 'वॉइस लॉग';
+
+  @override
+  String get voiceLogsTooltip => 'वॉइस लॉग';
+
+  @override
+  String get settings => 'सेटिंग्स';
+
+  @override
+  String get cancel => 'रद्द करें';
+
+  @override
+  String get save => 'सहेजें';
+
+  @override
+  String get back => 'वापस';
+
+  @override
+  String get refresh => 'रीफ़्रेश';
+
+  @override
+  String get delete => 'हटाएं';
+
+  @override
+  String get stop => 'रोकें';
+
+  @override
+  String get play => 'चलाएं';
+
+  @override
+  String get deleteVoiceLog => 'वॉइस लॉग हटाएं?';
+
+  @override
+  String get voiceLogDeleted => 'वॉइस लॉग हटा दिया गया';
+
+  @override
+  String get couldNotDeleteVoiceLog => 'वॉइस लॉग हटाया नहीं जा सका';
+
+  @override
+  String get noVoiceLogsYet => 'अभी तक कोई वॉइस लॉग नहीं';
+
+  @override
+  String get couldNotOpenChatLogs => 'चैट लॉग खोले नहीं जा सके।';
+
+  @override
+  String get couldNotLoadVoiceLogs => 'वॉइस लॉग लोड नहीं हो सके।';
+
+  @override
+  String get userVoice => 'उपयोगकर्ता की आवाज़';
+
+  @override
+  String get agentVoice => 'एजेंट की आवाज़';
+
+  @override
+  String get voiceRecording => 'वॉइस रिकॉर्डिंग';
+
+  @override
+  String get connections => 'कनेक्शन';
+
+  @override
+  String get getFreeApiKey => 'मुफ़्त Gemini API कुंजी प्राप्त करें';
+
+  @override
+  String get apiKey => 'API कुंजी';
+
+  @override
+  String get saveApiKey => 'API कुंजी सहेजें';
+
+  @override
+  String get apiKeySaved => 'API कुंजी सहेजी गई।';
+
+  @override
+  String get apiEndpoint => 'API एंडपॉइंट';
+
+  @override
+  String get endpointUrl => 'एंडपॉइंट URL';
+
+  @override
+  String get loadModules => 'मॉड्यूल लोड करें';
+
+  @override
+  String get modulesLoaded => 'एंडपॉइंट से मॉड्यूल लोड किए गए।';
+
+  @override
+  String get availableModules => 'उपलब्ध मॉड्यूल';
+
+  @override
+  String get selectModule => 'मॉड्यूल चुनें';
+
+  @override
+  String get subscription => 'सदस्यता';
+
+  @override
+  String get subscriptionStatus => 'सदस्यता स्थिति';
+
+  @override
+  String get active => 'सक्रिय';
+
+  @override
+  String get inactive => 'निष्क्रिय';
+
+  @override
+  String get restorePurchase => 'खरीदारी पुनर्स्थापित करें';
+
+  @override
+  String get manageSubscription => 'सदस्यता प्रबंधित करें';
+
+  @override
+  String get subscriptionRefreshed => 'सदस्यता स्थिति अपडेट की गई।';
+
+  @override
+  String get purchaseRestored => 'खरीदारी सफलतापूर्वक पुनर्स्थापित की गई।';
+
+  @override
+  String get noPurchaseFound => 'कोई सक्रिय खरीदारी नहीं मिली।';
+
+  @override
+  String get unableToOpenBrowser =>
+      'चयनित लिंक के लिए ब्राउज़र नहीं खोला जा सका।';
+
+  @override
+  String get support => 'सहायता';
+
+  @override
+  String get sendFeedback => 'फ़ीडबैक भेजें';
+
+  @override
+  String get privacyPolicy => 'गोपनीयता नीति';
+
+  @override
+  String get termsOfService => 'सेवा की शर्तें';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get selectLanguage => 'Select language';
+
+  @override
+  String get conversationLogs => 'बातचीत लॉग';
+
+  @override
+  String get noConversationLogsYet => 'अभी कोई बातचीत लॉग नहीं है';
+
+  @override
+  String get couldNotLoadConversationLogs => 'बातचीत लॉग लोड नहीं किए जा सके।';
+
+  @override
+  String get deleteConversationLog => 'बातचीत लॉग हटाएं?';
+
+  @override
+  String get conversationLogDeleted => 'बातचीत लॉग हटा दिया गया';
+
+  @override
+  String get couldNotDeleteConversationLog => 'बातचीत लॉग हटाया नहीं जा सका।';
+
+  @override
+  String get view => 'देखें';
+}
