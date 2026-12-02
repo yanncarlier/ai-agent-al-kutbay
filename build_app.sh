@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # build_app.sh
 # Simple build script for the Flutter Android app.
 
@@ -42,10 +43,6 @@ echo "Build complete: $APPBUNDLE_OUTPUT_DIR/${APP_NAME}_${VERSION}_${BUILD_NUMBE
 # Rename the generated APK to include app name, version and build number.
 # mv "$APK_OUTPUT_DIR/app-debug.apk" "$APK_OUTPUT_DIR/${APP_NAME}_${VERSION}_${BUILD_NUMBER}.apk"
 # echo "Build complete: $APK_OUTPUT_DIR/${APP_NAME}_${VERSION}_${BUILD_NUMBER}.apk"
-
-# Create and push a Git tag for the release.
-git tag -a ${APP_NAME}_${VERSION}_${BUILD_NUMBER} -m "Release version ${APP_NAME}_${VERSION}_${BUILD_NUMBER}"
-git push origin ${APP_NAME}_${VERSION}_${BUILD_NUMBER}
 
 # Create a GitHub release containing the generated APK.
 # gh release create ${APP_NAME}_${VERSION}_${BUILD_NUMBER} $APK_OUTPUT_DIR/${APP_NAME}_${VERSION}_${BUILD_NUMBER}.apk --title "Release ${APP_NAME}_${VERSION}_${BUILD_NUMBER}" --notes "Initial release of the app."
