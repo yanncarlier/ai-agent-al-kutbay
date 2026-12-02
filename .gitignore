@@ -646,3 +646,6 @@ ignore
 # Applications should commit the dependency lockfile (Flutter team
 # recommendation), overriding the generic Dart *.lock/pubspec.lock rules above.
 !pubspec.lock
+
+# Kotlin build sessions (transient)
+.kotlin/

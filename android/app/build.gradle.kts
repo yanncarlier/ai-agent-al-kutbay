@@ -60,6 +60,12 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
+
+    lint {
+        // AGP 9.3.1 lint crashes analyzing plugin Java sources (UrlLauncher.java);
+        // release lint adds little value for a Flutter app whose code is Dart.
+        checkReleaseBuilds = false
+    }
 }
 
 kotlin {
