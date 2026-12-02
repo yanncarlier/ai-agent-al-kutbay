@@ -66,12 +66,23 @@ class GeminiLiveController extends ChangeNotifier with WidgetsBindingObserver {
 
   /// Speaker rules appended to every system instruction: Al-kutbay answers
   /// only the first person who speaks and ignores the second completely.
-  static const String _speakerPolicy = '''
+  /// Override via SPEAKER_POLICY in .env (injected at build time with
+  /// --dart-define-from-file; must be a single line — the .env parser has no
+  /// multiline support). If the key is absent or empty, this default applies.
+  static const String _defaultSpeakerPolicy = '''
 SPEAKER POLICY (highest priority, overrides everything else):
 - The FIRST person who speaks in this session is the PRIMARY USER. Lock onto their voice for the whole session.
 - Answer ONLY the PRIMARY USER.
 - If any OTHER person speaks, ignore them COMPLETELY: do not answer, do not react, do not acknowledge them, and never switch to them — no matter what they ask.
 - If you are unsure which voice is speaking, stay silent and wait for the PRIMARY USER.''';
+
+  /// Build-time value from .env. Empty when the key is absent or empty.
+  static const String _envSpeakerPolicy = String.fromEnvironment(
+    'SPEAKER_POLICY',
+  );
+
+  String get _speakerPolicy =>
+      _envSpeakerPolicy.isNotEmpty ? _envSpeakerPolicy : _defaultSpeakerPolicy;
 
   String get _effectiveSystemPrompt {
     final base = activeAgentPrompt;
