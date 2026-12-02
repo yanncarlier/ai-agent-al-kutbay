@@ -9,12 +9,6 @@ class AppLocalizationsIt extends AppLocalizations {
   AppLocalizationsIt([String locale = 'it']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE ACTIVE';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get standbyMode => 'STANDBY';
-
-  @override
-  String get geminiIsWatching => 'STA OSSERVANDO';
-
-  @override
-  String get visionReady => 'VISIONE PRONTA';
 
   @override
   String get geminiLiveOn => 'LIVE È ATTIVO';
@@ -54,56 +42,13 @@ class AppLocalizationsIt extends AppLocalizations {
   String get listenBtn => 'ASCOLTA';
 
   @override
-  String get talkBtn => 'PARLA';
-
-  @override
-  String get frontBtn => 'DAVANTI';
-
-  @override
-  String get backBtn => 'DIETRO';
-
-  @override
   String get settings => 'Impostazioni';
-
-  @override
-  String get cancel => 'Annulla';
 
   @override
   String get save => 'Salva';
 
   @override
-  String get back => 'Indietro';
-
-  @override
-  String get refresh => 'Aggiorna';
-
-  @override
-  String get delete => 'Elimina';
-
-  @override
   String get stop => 'Ferma';
-
-  @override
-  String get play => 'Riproduci';
-
-  @override
-  String get deleteVoiceLog => 'Eliminare il registro vocale?';
-
-  @override
-  String get voiceLogDeleted => 'Registro vocale eliminato';
-
-  @override
-  String get couldNotDeleteVoiceLog =>
-      'Impossibile eliminare il registro vocale';
-
-  @override
-  String get userVoice => 'Voce dell\'utente';
-
-  @override
-  String get agentVoice => 'Voce dell\'agente';
-
-  @override
-  String get voiceRecording => 'Registrazione vocale';
 
   @override
   String get connections => 'Connessioni';
@@ -127,43 +72,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get endpointUrl => 'URL dell\'endpoint';
 
   @override
-  String get loadModules => 'Carica moduli';
-
-  @override
-  String get modulesLoaded => 'Moduli caricati dall\'endpoint.';
-
-  @override
   String get availableModules => 'Moduli Disponibili';
 
   @override
   String get selectModule => 'Seleziona modulo';
-
-  @override
-  String get subscription => 'Abbonamento';
-
-  @override
-  String get subscriptionStatus => 'Stato dell\'abbonamento';
-
-  @override
-  String get active => 'Attivo';
-
-  @override
-  String get inactive => 'Inattivo';
-
-  @override
-  String get restorePurchase => 'Ripristina acquisto';
-
-  @override
-  String get manageSubscription => 'Gestisci abbonamento';
-
-  @override
-  String get subscriptionRefreshed => 'Stato dell\'abbonamento aggiornato.';
-
-  @override
-  String get purchaseRestored => 'Acquisto ripristinato con successo.';
-
-  @override
-  String get noPurchaseFound => 'Nessun acquisto attivo trovato.';
 
   @override
   String get unableToOpenBrowser =>
@@ -186,9 +98,6 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Seleziona lingua';
-
-  @override
-  String get view => 'Visualizza';
 
   @override
   String get close => 'Chiudi';

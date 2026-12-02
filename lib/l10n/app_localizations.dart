@@ -124,18 +124,6 @@ abstract class AppLocalizations {
     Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')
   ];
 
-  /// No description provided for @appTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Al-kutbay'**
-  String get appTitle;
-
-  /// No description provided for @proBadge.
-  ///
-  /// In en, this message translates to:
-  /// **'PRO'**
-  String get proBadge;
-
   /// No description provided for @geminiLiveActive.
   ///
   /// In en, this message translates to:
@@ -153,18 +141,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'STANDBY'**
   String get standbyMode;
-
-  /// No description provided for @geminiIsWatching.
-  ///
-  /// In en, this message translates to:
-  /// **'WATCHING'**
-  String get geminiIsWatching;
-
-  /// No description provided for @visionReady.
-  ///
-  /// In en, this message translates to:
-  /// **'VISION READY'**
-  String get visionReady;
 
   /// No description provided for @geminiLiveOn.
   ///
@@ -214,35 +190,11 @@ abstract class AppLocalizations {
   /// **'LISTEN'**
   String get listenBtn;
 
-  /// No description provided for @talkBtn.
-  ///
-  /// In en, this message translates to:
-  /// **'TALK'**
-  String get talkBtn;
-
-  /// No description provided for @frontBtn.
-  ///
-  /// In en, this message translates to:
-  /// **'FRONT'**
-  String get frontBtn;
-
-  /// No description provided for @backBtn.
-  ///
-  /// In en, this message translates to:
-  /// **'BACK'**
-  String get backBtn;
-
   /// No description provided for @settings.
   ///
   /// In en, this message translates to:
   /// **'Settings'**
   String get settings;
-
-  /// No description provided for @cancel.
-  ///
-  /// In en, this message translates to:
-  /// **'Cancel'**
-  String get cancel;
 
   /// No description provided for @save.
   ///
@@ -250,71 +202,11 @@ abstract class AppLocalizations {
   /// **'Save'**
   String get save;
 
-  /// No description provided for @back.
-  ///
-  /// In en, this message translates to:
-  /// **'Back'**
-  String get back;
-
-  /// No description provided for @refresh.
-  ///
-  /// In en, this message translates to:
-  /// **'Refresh'**
-  String get refresh;
-
-  /// No description provided for @delete.
-  ///
-  /// In en, this message translates to:
-  /// **'Delete'**
-  String get delete;
-
   /// No description provided for @stop.
   ///
   /// In en, this message translates to:
   /// **'Stop'**
   String get stop;
-
-  /// No description provided for @play.
-  ///
-  /// In en, this message translates to:
-  /// **'Play'**
-  String get play;
-
-  /// No description provided for @deleteVoiceLog.
-  ///
-  /// In en, this message translates to:
-  /// **'Delete voice log?'**
-  String get deleteVoiceLog;
-
-  /// No description provided for @voiceLogDeleted.
-  ///
-  /// In en, this message translates to:
-  /// **'Voice log deleted'**
-  String get voiceLogDeleted;
-
-  /// No description provided for @couldNotDeleteVoiceLog.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not delete voice log'**
-  String get couldNotDeleteVoiceLog;
-
-  /// No description provided for @userVoice.
-  ///
-  /// In en, this message translates to:
-  /// **'User voice'**
-  String get userVoice;
-
-  /// No description provided for @agentVoice.
-  ///
-  /// In en, this message translates to:
-  /// **'Agent voice'**
-  String get agentVoice;
-
-  /// No description provided for @voiceRecording.
-  ///
-  /// In en, this message translates to:
-  /// **'Voice recording'**
-  String get voiceRecording;
 
   /// No description provided for @connections.
   ///
@@ -358,18 +250,6 @@ abstract class AppLocalizations {
   /// **'Endpoint URL'**
   String get endpointUrl;
 
-  /// No description provided for @loadModules.
-  ///
-  /// In en, this message translates to:
-  /// **'Load modules'**
-  String get loadModules;
-
-  /// No description provided for @modulesLoaded.
-  ///
-  /// In en, this message translates to:
-  /// **'Modules loaded from endpoint.'**
-  String get modulesLoaded;
-
   /// No description provided for @availableModules.
   ///
   /// In en, this message translates to:
@@ -381,60 +261,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Select module'**
   String get selectModule;
-
-  /// No description provided for @subscription.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription'**
-  String get subscription;
-
-  /// No description provided for @subscriptionStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription Status'**
-  String get subscriptionStatus;
-
-  /// No description provided for @active.
-  ///
-  /// In en, this message translates to:
-  /// **'Active'**
-  String get active;
-
-  /// No description provided for @inactive.
-  ///
-  /// In en, this message translates to:
-  /// **'Inactive'**
-  String get inactive;
-
-  /// No description provided for @restorePurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Restore Purchase'**
-  String get restorePurchase;
-
-  /// No description provided for @manageSubscription.
-  ///
-  /// In en, this message translates to:
-  /// **'Manage Subscription'**
-  String get manageSubscription;
-
-  /// No description provided for @subscriptionRefreshed.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription status refreshed.'**
-  String get subscriptionRefreshed;
-
-  /// No description provided for @purchaseRestored.
-  ///
-  /// In en, this message translates to:
-  /// **'Purchase restored successfully.'**
-  String get purchaseRestored;
-
-  /// No description provided for @noPurchaseFound.
-  ///
-  /// In en, this message translates to:
-  /// **'No active purchase found.'**
-  String get noPurchaseFound;
 
   /// No description provided for @unableToOpenBrowser.
   ///
@@ -477,12 +303,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Select language'**
   String get selectLanguage;
-
-  /// No description provided for @view.
-  ///
-  /// In en, this message translates to:
-  /// **'View'**
-  String get view;
 
   /// No description provided for @close.
   ///

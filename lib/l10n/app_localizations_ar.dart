@@ -9,12 +9,6 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE ACTIVE';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get standbyMode => 'STANDBY';
-
-  @override
-  String get geminiIsWatching => 'يراقب';
-
-  @override
-  String get visionReady => 'الرؤية جاهزة';
 
   @override
   String get geminiLiveOn => 'LIVE مفعّل';
@@ -55,55 +43,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get listenBtn => 'استماع';
 
   @override
-  String get talkBtn => 'تحدث';
-
-  @override
-  String get frontBtn => 'أمامية';
-
-  @override
-  String get backBtn => 'خلفية';
-
-  @override
   String get settings => 'الإعدادات';
-
-  @override
-  String get cancel => 'إلغاء';
 
   @override
   String get save => 'حفظ';
 
   @override
-  String get back => 'رجوع';
-
-  @override
-  String get refresh => 'تحديث';
-
-  @override
-  String get delete => 'حذف';
-
-  @override
   String get stop => 'إيقاف';
-
-  @override
-  String get play => 'تشغيل';
-
-  @override
-  String get deleteVoiceLog => 'حذف سجل الصوت؟';
-
-  @override
-  String get voiceLogDeleted => 'تم حذف سجل الصوت';
-
-  @override
-  String get couldNotDeleteVoiceLog => 'تعذر حذف سجل الصوت';
-
-  @override
-  String get userVoice => 'صوت المستخدم';
-
-  @override
-  String get agentVoice => 'صوت الوكيل';
-
-  @override
-  String get voiceRecording => 'تسجيل صوتي';
 
   @override
   String get connections => 'الاتصالات';
@@ -127,43 +73,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get endpointUrl => 'عنوان نقطة النهاية';
 
   @override
-  String get loadModules => 'تحميل الوحدات';
-
-  @override
-  String get modulesLoaded => 'تم تحميل الوحدات من نقطة النهاية.';
-
-  @override
   String get availableModules => 'الوحدات المتاحة';
 
   @override
   String get selectModule => 'اختر وحدة';
-
-  @override
-  String get subscription => 'الاشتراك';
-
-  @override
-  String get subscriptionStatus => 'حالة الاشتراك';
-
-  @override
-  String get active => 'نشط';
-
-  @override
-  String get inactive => 'غير نشط';
-
-  @override
-  String get restorePurchase => 'استعادة الشراء';
-
-  @override
-  String get manageSubscription => 'إدارة الاشتراك';
-
-  @override
-  String get subscriptionRefreshed => 'تم تحديث حالة الاشتراك.';
-
-  @override
-  String get purchaseRestored => 'تم استعادة الشراء بنجاح.';
-
-  @override
-  String get noPurchaseFound => 'لم يتم العثور على شراء نشط.';
 
   @override
   String get unableToOpenBrowser => 'تعذر فتح المتصفح للرابط المحدد.';
@@ -185,9 +98,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get selectLanguage => 'اختر اللغة';
-
-  @override
-  String get view => 'عرض';
 
   @override
   String get close => 'إغلاق';

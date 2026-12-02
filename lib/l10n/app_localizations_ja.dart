@@ -9,12 +9,6 @@ class AppLocalizationsJa extends AppLocalizations {
   AppLocalizationsJa([String locale = 'ja']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE ACTIVE';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get standbyMode => 'STANDBY';
-
-  @override
-  String get geminiIsWatching => '監視中';
-
-  @override
-  String get visionReady => 'ビジョン準備完了';
 
   @override
   String get geminiLiveOn => 'LIVE オン';
@@ -54,55 +42,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get listenBtn => '聞く';
 
   @override
-  String get talkBtn => '話す';
-
-  @override
-  String get frontBtn => '前面';
-
-  @override
-  String get backBtn => '背面';
-
-  @override
   String get settings => '設定';
-
-  @override
-  String get cancel => 'キャンセル';
 
   @override
   String get save => '保存';
 
   @override
-  String get back => '戻る';
-
-  @override
-  String get refresh => '更新';
-
-  @override
-  String get delete => '削除';
-
-  @override
   String get stop => '停止';
-
-  @override
-  String get play => '再生';
-
-  @override
-  String get deleteVoiceLog => '音声ログを削除しますか？';
-
-  @override
-  String get voiceLogDeleted => '音声ログが削除されました';
-
-  @override
-  String get couldNotDeleteVoiceLog => '音声ログを削除できませんでした';
-
-  @override
-  String get userVoice => 'ユーザーの音声';
-
-  @override
-  String get agentVoice => 'エージェントの音声';
-
-  @override
-  String get voiceRecording => '音声録音';
 
   @override
   String get connections => '接続';
@@ -126,43 +72,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get endpointUrl => 'エンドポイントURL';
 
   @override
-  String get loadModules => 'モジュールを読み込む';
-
-  @override
-  String get modulesLoaded => 'エンドポイントからモジュールが読み込まれました。';
-
-  @override
   String get availableModules => '利用可能なモジュール';
 
   @override
   String get selectModule => 'モジュールを選択';
-
-  @override
-  String get subscription => 'サブスクリプション';
-
-  @override
-  String get subscriptionStatus => 'サブスクリプション状況';
-
-  @override
-  String get active => '有効';
-
-  @override
-  String get inactive => '無効';
-
-  @override
-  String get restorePurchase => '購入を復元';
-
-  @override
-  String get manageSubscription => 'サブスクリプションを管理';
-
-  @override
-  String get subscriptionRefreshed => 'サブスクリプション状況が更新されました。';
-
-  @override
-  String get purchaseRestored => '購入が正常に復元されました。';
-
-  @override
-  String get noPurchaseFound => '有効な購入が見つかりません。';
 
   @override
   String get unableToOpenBrowser => '選択したリンクのブラウザを開けませんでした。';
@@ -184,9 +97,6 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get selectLanguage => '言語を選択';
-
-  @override
-  String get view => '表示';
 
   @override
   String get close => '閉じる';

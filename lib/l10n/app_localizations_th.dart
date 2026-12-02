@@ -9,12 +9,6 @@ class AppLocalizationsTh extends AppLocalizations {
   AppLocalizationsTh([String locale = 'th']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE ACTIVE';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get standbyMode => 'STANDBY';
-
-  @override
-  String get geminiIsWatching => 'กำลังดู';
-
-  @override
-  String get visionReady => 'พร้อมใช้จดจำภาพ';
 
   @override
   String get geminiLiveOn => 'LIVE เปิดอยู่';
@@ -54,55 +42,13 @@ class AppLocalizationsTh extends AppLocalizations {
   String get listenBtn => 'ฟัง';
 
   @override
-  String get talkBtn => 'พูด';
-
-  @override
-  String get frontBtn => 'หน้า';
-
-  @override
-  String get backBtn => 'หลัง';
-
-  @override
   String get settings => 'ตั้งค่า';
-
-  @override
-  String get cancel => 'ยกเลิก';
 
   @override
   String get save => 'บันทึก';
 
   @override
-  String get back => 'กลับ';
-
-  @override
-  String get refresh => 'รีเฟรช';
-
-  @override
-  String get delete => 'ลบ';
-
-  @override
   String get stop => 'หยุด';
-
-  @override
-  String get play => 'เล่น';
-
-  @override
-  String get deleteVoiceLog => 'ลบบันทึกเสียง?';
-
-  @override
-  String get voiceLogDeleted => 'ลบบันทึกเสียงแล้ว';
-
-  @override
-  String get couldNotDeleteVoiceLog => 'ไม่สามารถลบบันทึกเสียงได้';
-
-  @override
-  String get userVoice => 'เสียงผู้ใช้';
-
-  @override
-  String get agentVoice => 'เสียงผู้ช่วย';
-
-  @override
-  String get voiceRecording => 'กำลังบันทึกเสียง';
 
   @override
   String get connections => 'การเชื่อมต่อ';
@@ -126,43 +72,10 @@ class AppLocalizationsTh extends AppLocalizations {
   String get endpointUrl => 'URL Endpoint';
 
   @override
-  String get loadModules => 'โหลดโมดูล';
-
-  @override
-  String get modulesLoaded => 'โหลดโมดูลจาก endpoint แล้ว';
-
-  @override
   String get availableModules => 'โมดูลที่มี';
 
   @override
   String get selectModule => 'เลือกโมดูล';
-
-  @override
-  String get subscription => 'การสมัครสมาชิก';
-
-  @override
-  String get subscriptionStatus => 'สถานะการสมัครสมาชิก';
-
-  @override
-  String get active => 'ใช้งานอยู่';
-
-  @override
-  String get inactive => 'ไม่ใช้งาน';
-
-  @override
-  String get restorePurchase => 'เรียกคืนการสั่งซื้อ';
-
-  @override
-  String get manageSubscription => 'จัดการการสมัครสมาชิก';
-
-  @override
-  String get subscriptionRefreshed => 'สถานะการสมัครสมาชิกอัปเดตแล้ว';
-
-  @override
-  String get purchaseRestored => 'เรียกคืนการสั่งซื้อสำเร็จ';
-
-  @override
-  String get noPurchaseFound => 'ไม่พบการสั่งซื้อที่ใช้งานอยู่';
 
   @override
   String get unableToOpenBrowser =>
@@ -185,9 +98,6 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get selectLanguage => 'เลือกภาษา';
-
-  @override
-  String get view => 'ดู';
 
   @override
   String get close => 'ปิด';

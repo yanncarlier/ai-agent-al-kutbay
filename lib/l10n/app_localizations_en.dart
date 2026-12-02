@@ -9,12 +9,6 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE ACTIVE';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get standbyMode => 'STANDBY';
-
-  @override
-  String get geminiIsWatching => 'WATCHING';
-
-  @override
-  String get visionReady => 'VISION READY';
 
   @override
   String get geminiLiveOn => 'LIVE IS ON';
@@ -54,55 +42,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get listenBtn => 'LISTEN';
 
   @override
-  String get talkBtn => 'TALK';
-
-  @override
-  String get frontBtn => 'FRONT';
-
-  @override
-  String get backBtn => 'BACK';
-
-  @override
   String get settings => 'Settings';
-
-  @override
-  String get cancel => 'Cancel';
 
   @override
   String get save => 'Save';
 
   @override
-  String get back => 'Back';
-
-  @override
-  String get refresh => 'Refresh';
-
-  @override
-  String get delete => 'Delete';
-
-  @override
   String get stop => 'Stop';
-
-  @override
-  String get play => 'Play';
-
-  @override
-  String get deleteVoiceLog => 'Delete voice log?';
-
-  @override
-  String get voiceLogDeleted => 'Voice log deleted';
-
-  @override
-  String get couldNotDeleteVoiceLog => 'Could not delete voice log';
-
-  @override
-  String get userVoice => 'User voice';
-
-  @override
-  String get agentVoice => 'Agent voice';
-
-  @override
-  String get voiceRecording => 'Voice recording';
 
   @override
   String get connections => 'Connections';
@@ -126,43 +72,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get endpointUrl => 'Endpoint URL';
 
   @override
-  String get loadModules => 'Load modules';
-
-  @override
-  String get modulesLoaded => 'Modules loaded from endpoint.';
-
-  @override
   String get availableModules => 'Available Modules';
 
   @override
   String get selectModule => 'Select module';
-
-  @override
-  String get subscription => 'Subscription';
-
-  @override
-  String get subscriptionStatus => 'Subscription Status';
-
-  @override
-  String get active => 'Active';
-
-  @override
-  String get inactive => 'Inactive';
-
-  @override
-  String get restorePurchase => 'Restore Purchase';
-
-  @override
-  String get manageSubscription => 'Manage Subscription';
-
-  @override
-  String get subscriptionRefreshed => 'Subscription status refreshed.';
-
-  @override
-  String get purchaseRestored => 'Purchase restored successfully.';
-
-  @override
-  String get noPurchaseFound => 'No active purchase found.';
 
   @override
   String get unableToOpenBrowser =>
@@ -185,9 +98,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Select language';
-
-  @override
-  String get view => 'View';
 
   @override
   String get close => 'Close';

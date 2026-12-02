@@ -9,12 +9,6 @@ class AppLocalizationsUk extends AppLocalizations {
   AppLocalizationsUk([String locale = 'uk']) : super(locale);
 
   @override
-  String get appTitle => 'Al-kutbay';
-
-  @override
-  String get proBadge => 'PRO';
-
-  @override
   String get geminiLiveActive => 'LIVE АКТИВНО';
 
   @override
@@ -22,12 +16,6 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get standbyMode => 'ОЧІКУВАННЯ';
-
-  @override
-  String get geminiIsWatching => 'ВІДЕО';
-
-  @override
-  String get visionReady => 'ВІДЕО ГОТОВО';
 
   @override
   String get geminiLiveOn => 'LIVE УВІМКНЕНО';
@@ -55,55 +43,13 @@ class AppLocalizationsUk extends AppLocalizations {
   String get listenBtn => 'СЛУХАТИ';
 
   @override
-  String get talkBtn => 'ГОВОРИТИ';
-
-  @override
-  String get frontBtn => 'ПЕРЕДНЯ';
-
-  @override
-  String get backBtn => 'ЗАДНЯ';
-
-  @override
   String get settings => 'Налаштування';
-
-  @override
-  String get cancel => 'Скасувати';
 
   @override
   String get save => 'Зберегти';
 
   @override
-  String get back => 'Назад';
-
-  @override
-  String get refresh => 'Оновити';
-
-  @override
-  String get delete => 'Видалити';
-
-  @override
   String get stop => 'Зупинити';
-
-  @override
-  String get play => 'Відтворити';
-
-  @override
-  String get deleteVoiceLog => 'Видалити голосовий журнал?';
-
-  @override
-  String get voiceLogDeleted => 'Голосовий журнал видалено';
-
-  @override
-  String get couldNotDeleteVoiceLog => 'Не вдалося видалити голосовий журнал';
-
-  @override
-  String get userVoice => 'Голос користувача';
-
-  @override
-  String get agentVoice => 'Голос агента';
-
-  @override
-  String get voiceRecording => 'Голосовий запис';
 
   @override
   String get connections => 'З\'єднання';
@@ -127,43 +73,10 @@ class AppLocalizationsUk extends AppLocalizations {
   String get endpointUrl => 'URL кінцевої точки';
 
   @override
-  String get loadModules => 'Завантажити модулі';
-
-  @override
-  String get modulesLoaded => 'Модулі завантажено з кінцевої точки.';
-
-  @override
   String get availableModules => 'Доступні модулі';
 
   @override
   String get selectModule => 'Вибрати модуль';
-
-  @override
-  String get subscription => 'Підписка';
-
-  @override
-  String get subscriptionStatus => 'Статус підписки';
-
-  @override
-  String get active => 'Активно';
-
-  @override
-  String get inactive => 'Неактивно';
-
-  @override
-  String get restorePurchase => 'Відновити покупку';
-
-  @override
-  String get manageSubscription => 'Керування підпискою';
-
-  @override
-  String get subscriptionRefreshed => 'Статус підписки оновлено.';
-
-  @override
-  String get purchaseRestored => 'Покупку успішно відновлено.';
-
-  @override
-  String get noPurchaseFound => 'Активних покупок не знайдено.';
 
   @override
   String get unableToOpenBrowser =>
@@ -186,9 +99,6 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get selectLanguage => 'Вибрати мову';
-
-  @override
-  String get view => 'Переглянути';
 
   @override
   String get close => 'Закрити';
