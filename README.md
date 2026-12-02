@@ -1,4 +1,4 @@
-# ai_agent_al-kutbay
+# Ai agent Al-kutbay
 
 # Install / run notes
 
